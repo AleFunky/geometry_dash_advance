@@ -25,7 +25,7 @@ If you want to access to developer builds, you can download the latest nightly b
 |[Okujassu](https://github.com/okujassu)|levels, music|
 |[milkywaydotmoe](https://github.com/milkywaydotmoe)|music and graphics|
 |[KawaiiDawn](https://github.com/Astroclimber26)|graphics|
-|[KirikkSiSq](https://github.com/KirikkSiSq)|graphics|
+|[KirikkSiSq](https://github.com/KirikkSiSq)|graphics and levels|
 |Hatswitch|Music and levels|
 |[SeaGlowingPro](https://github.com/SeaGlowingPro)|levels|
 |Crafty Jumper|music and levels (Select Payment Type, Pyrophoric)|
