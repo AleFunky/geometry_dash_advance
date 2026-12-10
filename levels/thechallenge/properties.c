@@ -14,7 +14,7 @@ const unsigned int thechallenge_properties[] = {
  /*level width*/   245,
  /*song*/          MOD_TCHAL,
  /*name length*/   12,
- /*difficulty*/    7,
+ /*difficulty*/    2,
  /*stars*/         3,
  /*coins number*/  0,
  /*background*/    3,

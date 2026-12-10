@@ -10,7 +10,7 @@
   <property name="COL2" type="color" value="#ffff0100"/>
   <property name="COL3" type="color" value="#ffff0b00"/>
   <property name="COL4" type="color" value="#ff000000"/>
-  <property name="Difficulty" value="NA"/>
+  <property name="Difficulty" value="HARD"/>
   <property name="GROUND" type="color" value="#ff000000"/>
   <property name="Gamemode" type="int" value="0"/>
   <property name="Ground Type" type="int" value="3"/>

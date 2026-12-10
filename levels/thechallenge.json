@@ -5118,7 +5118,7 @@
         {
          "name":"Difficulty",
          "type":"string",
-         "value":"NA"
+         "value":"HARD"
         }, 
         {
          "name":"GROUND",
