@@ -21,6 +21,7 @@ levels=(
   theoryofeverything2
   thechallenge
   autocycles
+  autobot
   sonar
   retray
   invisontrack

@@ -21,6 +21,7 @@ py export_levels.py^
  theoryofeverything2^
  thechallenge^
  autocycles^
+ autobot^
  sonar^
  retray^
  invisontrack^
