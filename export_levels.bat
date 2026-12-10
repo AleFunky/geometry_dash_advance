@@ -19,6 +19,7 @@ py export_levels.py^
  hexagonforce^
  blastprocessing^
  theoryofeverything2^
+ thechallenge^
  autocycles^
  sonar^
  retray^
@@ -52,6 +53,9 @@ py export_levels.py^
  rose^
  problematic^
  deathmoon^
+ dorabaedifficult4^
+ dorabaedifficult2^
+ watertemple^
  acropolis^
  kaleidoscopic^
  everyend^

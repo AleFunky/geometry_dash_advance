@@ -17,7 +17,7 @@
 #define NUM_COINS_PER_LEVEL 8
 
 // Number of main menu levels
-#define NUM_MAIN_MENU_LEVELS 18
+#define NUM_MAIN_MENU_LEVELS 19
 
 /* GAMEPLAY */
 // Number of stored checkpoints before older ones are overwritten
@@ -30,7 +30,7 @@
 
 /* SAVES */
 // Version of the level save, increment if a new level is added
-#define LEVEL_VERSION 22
+#define LEVEL_VERSION 23
  
 // Version of the non level save, increment if a wipe is needed
 #define DATA_VERSION 9

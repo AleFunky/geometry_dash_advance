@@ -19,6 +19,7 @@ levels=(
   hexagonforce
   blastprocessing
   theoryofeverything2
+  thechallenge
   autocycles
   sonar
   retray
@@ -49,8 +50,11 @@ levels=(
   rose
   problematic
   deathmoon
-  kaleidoscopic
+  dorabaedifficult4
+  dorabaedifficult2
+  watertemple
   acropolis
+  kaleidoscopic
   everyend
   test
   test2
