@@ -235,8 +235,16 @@
 #include "leveleasy/SP.h"
 #include "leveleasy/properties.h"
 
+// endofline
+#define endofline_ID 25
+
+#include "endofline/l1.h"
+#include "endofline/l2.h"
+#include "endofline/SP.h"
+#include "endofline/properties.h"
+
 // dorabaebasic
-#define dorabaebasic_ID 25
+#define dorabaebasic_ID 26
 
 #include "dorabaebasic/l1.h"
 #include "dorabaebasic/l2.h"
@@ -244,7 +252,7 @@
 #include "dorabaebasic/properties.h"
 
 // dorabaebasic2
-#define dorabaebasic2_ID 26
+#define dorabaebasic2_ID 27
 
 #include "dorabaebasic2/l1.h"
 #include "dorabaebasic2/l2.h"
@@ -252,15 +260,31 @@
 #include "dorabaebasic2/properties.h"
 
 // dorabaebasic4
-#define dorabaebasic4_ID 27
+#define dorabaebasic4_ID 28
 
 #include "dorabaebasic4/l1.h"
 #include "dorabaebasic4/l2.h"
 #include "dorabaebasic4/SP.h"
 #include "dorabaebasic4/properties.h"
 
+// dorabaebasic5
+#define dorabaebasic5_ID 29
+
+#include "dorabaebasic5/l1.h"
+#include "dorabaebasic5/l2.h"
+#include "dorabaebasic5/SP.h"
+#include "dorabaebasic5/properties.h"
+
+// dorabaebasic6
+#define dorabaebasic6_ID 30
+
+#include "dorabaebasic6/l1.h"
+#include "dorabaebasic6/l2.h"
+#include "dorabaebasic6/SP.h"
+#include "dorabaebasic6/properties.h"
+
 // dorabaebasic7
-#define dorabaebasic7_ID 28
+#define dorabaebasic7_ID 31
 
 #include "dorabaebasic7/l1.h"
 #include "dorabaebasic7/l2.h"
@@ -268,7 +292,7 @@
 #include "dorabaebasic7/properties.h"
 
 // goldenclub
-#define goldenclub_ID 29
+#define goldenclub_ID 32
 
 #include "goldenclub/l1.h"
 #include "goldenclub/l2.h"
@@ -276,7 +300,7 @@
 #include "goldenclub/properties.h"
 
 // squareadv
-#define squareadv_ID 30
+#define squareadv_ID 33
 
 #include "squareadv/l1.h"
 #include "squareadv/l2.h"
@@ -284,7 +308,7 @@
 #include "squareadv/properties.h"
 
 // selectpaymenttype
-#define selectpaymenttype_ID 31
+#define selectpaymenttype_ID 34
 
 #include "selectpaymenttype/l1.h"
 #include "selectpaymenttype/l2.h"
@@ -292,7 +316,7 @@
 #include "selectpaymenttype/properties.h"
 
 // storymadness
-#define storymadness_ID 32
+#define storymadness_ID 35
 
 #include "storymadness/l1.h"
 #include "storymadness/l2.h"
@@ -300,7 +324,7 @@
 #include "storymadness/properties.h"
 
 // groundtospace
-#define groundtospace_ID 33
+#define groundtospace_ID 36
 
 #include "groundtospace/l1.h"
 #include "groundtospace/l2.h"
@@ -308,7 +332,7 @@
 #include "groundtospace/properties.h"
 
 // one
-#define one_ID 34
+#define one_ID 37
 
 #include "one/l1.h"
 #include "one/l2.h"
@@ -316,7 +340,7 @@
 #include "one/properties.h"
 
 // dynamicontrack
-#define dynamicontrack_ID 35
+#define dynamicontrack_ID 38
 
 #include "dynamicontrack/l1.h"
 #include "dynamicontrack/l2.h"
@@ -324,7 +348,7 @@
 #include "dynamicontrack/properties.h"
 
 // iceland
-#define iceland_ID 36
+#define iceland_ID 39
 
 #include "iceland/l1.h"
 #include "iceland/l2.h"
@@ -332,7 +356,7 @@
 #include "iceland/properties.h"
 
 // ultimatedestruction
-#define ultimatedestruction_ID 37
+#define ultimatedestruction_ID 40
 
 #include "ultimatedestruction/l1.h"
 #include "ultimatedestruction/l2.h"
@@ -340,7 +364,7 @@
 #include "ultimatedestruction/properties.h"
 
 // pyrophoric
-#define pyrophoric_ID 38
+#define pyrophoric_ID 41
 
 #include "pyrophoric/l1.h"
 #include "pyrophoric/l2.h"
@@ -348,7 +372,7 @@
 #include "pyrophoric/properties.h"
 
 // cantletgov2
-#define cantletgov2_ID 39
+#define cantletgov2_ID 42
 
 #include "cantletgov2/l1.h"
 #include "cantletgov2/l2.h"
@@ -356,7 +380,7 @@
 #include "cantletgov2/properties.h"
 
 // f
-#define f_ID 40
+#define f_ID 43
 
 #include "f/l1.h"
 #include "f/l2.h"
@@ -364,7 +388,7 @@
 #include "f/properties.h"
 
 // funnygameholiday
-#define funnygameholiday_ID 41
+#define funnygameholiday_ID 44
 
 #include "funnygameholiday/l1.h"
 #include "funnygameholiday/l2.h"
@@ -372,7 +396,7 @@
 #include "funnygameholiday/properties.h"
 
 // revolution
-#define revolution_ID 42
+#define revolution_ID 45
 
 #include "revolution/l1.h"
 #include "revolution/l2.h"
@@ -380,7 +404,7 @@
 #include "revolution/properties.h"
 
 // tig_oglevel
-#define tig_oglevel_ID 43
+#define tig_oglevel_ID 46
 
 #include "tig_oglevel/l1.h"
 #include "tig_oglevel/l2.h"
@@ -388,7 +412,7 @@
 #include "tig_oglevel/properties.h"
 
 // fireaura_tig
-#define fireaura_tig_ID 44
+#define fireaura_tig_ID 47
 
 #include "fireaura_tig/l1.h"
 #include "fireaura_tig/l2.h"
@@ -396,7 +420,7 @@
 #include "fireaura_tig/properties.h"
 
 // thenightmare
-#define thenightmare_ID 45
+#define thenightmare_ID 48
 
 #include "thenightmare/l1.h"
 #include "thenightmare/l2.h"
@@ -404,7 +428,7 @@
 #include "thenightmare/properties.h"
 
 // demonjumper
-#define demonjumper_ID 46
+#define demonjumper_ID 49
 
 #include "demonjumper/l1.h"
 #include "demonjumper/l2.h"
@@ -412,7 +436,7 @@
 #include "demonjumper/properties.h"
 
 // rose
-#define rose_ID 47
+#define rose_ID 50
 
 #include "rose/l1.h"
 #include "rose/l2.h"
@@ -420,7 +444,7 @@
 #include "rose/properties.h"
 
 // problematic
-#define problematic_ID 48
+#define problematic_ID 51
 
 #include "problematic/l1.h"
 #include "problematic/l2.h"
@@ -428,7 +452,7 @@
 #include "problematic/properties.h"
 
 // deathmoon
-#define deathmoon_ID 49
+#define deathmoon_ID 52
 
 #include "deathmoon/l1.h"
 #include "deathmoon/l2.h"
@@ -436,7 +460,7 @@
 #include "deathmoon/properties.h"
 
 // dorabaedifficult4
-#define dorabaedifficult4_ID 50
+#define dorabaedifficult4_ID 53
 
 #include "dorabaedifficult4/l1.h"
 #include "dorabaedifficult4/l2.h"
@@ -444,7 +468,7 @@
 #include "dorabaedifficult4/properties.h"
 
 // dorabaedifficult2
-#define dorabaedifficult2_ID 51
+#define dorabaedifficult2_ID 54
 
 #include "dorabaedifficult2/l1.h"
 #include "dorabaedifficult2/l2.h"
@@ -452,7 +476,7 @@
 #include "dorabaedifficult2/properties.h"
 
 // watertemple
-#define watertemple_ID 52
+#define watertemple_ID 55
 
 #include "watertemple/l1.h"
 #include "watertemple/l2.h"
@@ -460,7 +484,7 @@
 #include "watertemple/properties.h"
 
 // acropolis
-#define acropolis_ID 53
+#define acropolis_ID 56
 
 #include "acropolis/l1.h"
 #include "acropolis/l2.h"
@@ -468,7 +492,7 @@
 #include "acropolis/properties.h"
 
 // kaleidoscopic
-#define kaleidoscopic_ID 54
+#define kaleidoscopic_ID 57
 
 #include "kaleidoscopic/l1.h"
 #include "kaleidoscopic/l2.h"
@@ -476,7 +500,7 @@
 #include "kaleidoscopic/properties.h"
 
 // everyend
-#define everyend_ID 55
+#define everyend_ID 58
 
 #include "everyend/l1.h"
 #include "everyend/l2.h"
@@ -484,7 +508,7 @@
 #include "everyend/properties.h"
 
 // test
-#define test_ID 56
+#define test_ID 59
 
 #include "test/l1.h"
 #include "test/l2.h"
@@ -492,7 +516,7 @@
 #include "test/properties.h"
 
 // test2
-#define test2_ID 57
+#define test2_ID 60
 
 #include "test2/l1.h"
 #include "test2/l2.h"
@@ -500,13 +524,13 @@
 #include "test2/properties.h"
 
 // endless
-#define endless_ID 58
+#define endless_ID 61
 
 #include "endless/l1.h"
 #include "endless/l2.h"
 #include "endless/SP.h"
 #include "endless/properties.h"
 
-#define LEVEL_COUNT 59
+#define LEVEL_COUNT 62
 extern ROM_DATA const u16 *level_defines[][4];
 extern ROM_DATA const u8 *level_names[];
