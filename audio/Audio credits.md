@@ -24,6 +24,7 @@
 |Hexagon Force|Waterflame|ElAngel378|
 |Blast Processing|Waterflame|milkywaydotmoe|
 |Theory of Everything 2|DJ-Nate|Sotos_24 & ziqiangao|
+|The Challenge|RobTop|Xamix|
 
 ## Custom Music
 
