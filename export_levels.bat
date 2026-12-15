@@ -19,14 +19,19 @@ py export_levels.py^
  hexagonforce^
  blastprocessing^
  theoryofeverything2^
+ thechallenge^
  autocycles^
+ autobot^
  sonar^
  retray^
  invisontrack^
  leveleasy^
+ endofline^
  dorabaebasic^
  dorabaebasic2^
  dorabaebasic4^
+ dorabaebasic5^
+ dorabaebasic6^
  dorabaebasic7^
  goldenclub^
  squareadv^
@@ -49,6 +54,9 @@ py export_levels.py^
  rose^
  problematic^
  deathmoon^
+ dorabaedifficult4^
+ dorabaedifficult2^
+ watertemple^
  acropolis^
  kaleidoscopic^
  everyend^
