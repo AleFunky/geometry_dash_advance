@@ -25,6 +25,7 @@ py export_levels.py^
  sonar^
  retray^
  invisontrack^
+ xmaschallenge^
  leveleasy^
  endofline^
  dorabaebasic^

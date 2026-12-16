@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="133" height="27" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="725">
+ <editorsettings>
+  <export target="xmaschallenge.json" format="json"/>
+ </editorsettings>
+ <properties>
+  <property name="BG" type="color" value="#ff000000"/>
+  <property name="Background Type" type="int" value="0"/>
+  <property name="COL1" type="color" value="#ffff0000"/>
+  <property name="COL2" type="color" value="#ff37ff00"/>
+  <property name="COL3" type="color" value="#ffff0000"/>
+  <property name="COL4" type="color" value="#ff37ff00"/>
+  <property name="Difficulty" value="EASY"/>
+  <property name="GROUND" type="color" value="#ff000000"/>
+  <property name="Gamemode" type="int" value="1"/>
+  <property name="Ground Type" type="int" value="0"/>
+  <property name="Level name" value="XMAS CHALLENGE"/>
+  <property name="OBJ" type="color" value="#ff3a3a3a"/>
+  <property name="Song" value="SNOW"/>
+  <property name="Speed" type="int" value="1"/>
+  <property name="Stars" type="int" value="2"/>
+ </properties>
+ <tileset firstgid="1" source="famidash.tsx"/>
+ <tileset firstgid="16385" source="sprites.tsx"/>
+ <layer id="4" name="l2" width="133" height="27">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,70,1,1,1,1,1,1,1,1,1,1,1,1,1,71,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3470,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3426,1,1,1,1,1,1,1,1,1,1,1,1,903,1,1,1,1,1,1,1,3428,3428,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,904,1,1,1,1,1,1,1,3470,3469,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+59,59,59,59,59,59,59,59,59,59,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,59,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,3427,1,3470,1,5520,1,3470,1,5520,1,3470,1,5528,1,3470,1,5528,3470,5520,1,3470,1,5520,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,903,5528,3428,3428,5527,903,5519,3428,3428,3428,5520,903,5528,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,3427,1,3470,1,5520,1,3470,1,5520,1,3470,1,5528,1,3470,1,5528,3470,5520,1,3470,1,5520,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,904,5528,3470,3469,5527,904,5519,3470,3469,3470,5520,904,5528,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,3427,1,3470,1,5520,1,3470,1,5520,1,3470,1,5528,1,3470,1,5528,3470,5520,1,3470,1,5520,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,904,5528,3428,3428,5527,903,5519,3428,3428,3428,5520,903,5528,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,72,84,84,84,84,84,84,84,84,84,84,84,84,84,73,1,3427,1,3470,1,5520,1,3470,1,5520,1,3470,1,5528,1,3470,1,5528,3470,5520,1,3470,1,5520,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,903,5528,3470,3469,5527,904,5519,3470,3469,3470,5520,904,5528,1,1,1,1,1,1,1,72,84,84,84,84,84,84,84,84,84,84,84,84,84,73,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3368,3366,3368,3366,3367,3371,3367,3368,1,3368,3366,3367,3371,3366,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,3470,1,5520,1,3470,1,5520,1,3470,1,5528,1,3470,1,5528,3470,5520,1,3470,1,5520,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,904,5528,3428,3428,5527,1,5519,3428,3428,3428,5520,903,5528,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3368,1,3368,1,3367,3371,3364,3368,1,3368,1,3367,3366,3372,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,3470,1,5520,1,3470,1,5520,1,3470,1,5528,1,3470,1,5528,3470,5520,1,3470,1,5520,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,1,5528,3470,3469,5527,1,5519,3470,3469,3470,5520,904,5528,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3363,3366,3363,1,3364,3364,1,3363,3366,3363,3366,3364,3366,3366,1,1,7,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,3470,1,5520,1,3470,1,5520,1,3470,1,5528,1,3470,1,5528,3470,5520,1,3470,1,5520,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,1,5528,3428,3428,5527,1,5519,3428,3428,3428,5520,1,5528,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,70,84,84,84,84,84,84,84,84,84,84,84,84,84,71,1,3427,1,3470,1,3469,1,3470,1,3469,1,3470,1,3469,1,3470,1,3469,3470,3469,1,3470,1,3469,1,3470,1,3470,1,3470,1,3470,1,3470,1,3470,3428,5520,1,5528,3470,3469,5527,903,5519,3470,3469,3470,5520,1,5528,1,1,1,1,1,1,1,70,84,84,84,84,84,84,84,84,84,84,84,84,84,71,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,3435,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3426,3436,5520,903,5528,3428,3428,5527,904,5519,3428,3428,3428,5520,1,5528,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7,
+1,1,1,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,5520,904,5528,3470,3469,5527,904,5519,3470,3469,3470,5520,904,5528,1,1,1,1,1,1,1,83,5520,1,5528,1,5520,1,5528,1,5520,1,5528,1,5520,83,1,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,7
+</data>
+ </layer>
+ <layer id="1" name="l1" width="133" height="27">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3315,1,1,1,1,1,1,1,3427,3427,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3314,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3411,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3412,1,3469,1,3469,5519,3469,1,3469,5519,3469,1,3469,5527,3469,1,3469,5527,1,5519,3469,1,3469,5519,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,3315,5527,3427,3427,5528,3315,5520,3427,3427,3427,5519,3315,5527,1,1,1,1,1,1,3411,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3412,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3395,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3396,1,3469,1,3469,5519,3469,1,3469,5519,3469,1,3469,5527,3469,1,3469,5527,1,5519,3469,1,3469,5519,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,3314,5527,1,1,5528,3314,5520,1,1,1,5519,3314,5527,1,1,1,1,1,1,3395,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3396,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3411,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3412,1,3469,1,3469,5519,3469,1,3469,5519,3469,1,3469,5527,3469,1,3469,5527,1,5519,3469,1,3469,5519,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,3314,5527,3427,3427,5528,3315,5520,3427,3427,3427,5519,3315,5527,1,1,1,1,1,1,3411,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3412,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3395,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3396,1,3469,1,3469,5519,3469,1,3469,5519,3469,1,3469,5527,3469,1,3469,5527,1,5519,3469,1,3469,5519,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,3315,5527,1,1,5528,3314,5520,1,1,1,5519,3314,5527,1,1,1,1,1,1,3395,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3396,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3403,3394,3410,3394,3410,3394,3410,3394,3410,3394,3410,3394,3410,3394,3410,3394,3404,1,3469,1,3469,5519,3469,1,3469,5519,3469,1,3469,5527,3469,1,3469,5527,1,5519,3469,1,3469,5519,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,3314,5527,3427,3427,5528,1,5520,3427,3427,3427,5519,3315,5527,1,1,1,1,1,1,3403,3394,3410,3394,3410,3394,3410,3394,3410,3394,3410,3394,3410,3394,3410,3394,3404,1,1,1,1,1,3320,3318,3318,3320,3318,3318,3320,1,1,1,1,1,1,1,1,3366,1,3361,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3469,1,3469,5519,3469,1,3469,5519,3469,1,3469,5527,3469,1,3469,5527,1,5519,3469,1,3469,5519,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,1,5527,1,1,5528,1,5520,1,1,1,5519,3314,5527,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3320,1,1,3320,1,1,3320,1,1,1,1,1,1,1,1,1,1,1,3364,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3401,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3402,1,3469,1,3469,5519,3469,1,3469,5519,3469,1,3469,5527,3469,1,3469,5527,1,5519,3469,1,3469,5519,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,1,5527,3427,3427,5528,1,5520,3427,3427,3427,5519,1,5527,1,1,1,1,1,1,3401,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3402,1,1,1,1,1,3320,1,3324,3320,1,3324,3320,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3395,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3396,1,3469,1,3469,766,3469,1,3469,766,3469,1,3469,942,3469,1,3469,942,1,766,3469,1,3469,766,3469,1,3469,1,3469,1,3469,1,3469,1,3469,1,1,5519,1,5527,1,1,5528,3315,5520,1,1,1,5519,1,5527,1,1,1,1,1,1,3395,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3396,1,1,1,1,1,3320,3317,3322,3320,3317,3322,3313,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3411,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3412,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,5519,3315,5527,3427,3427,5528,3314,5520,3427,3427,3427,5519,1,5527,1,1,1,1,1,1,3411,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3412,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1,
+1,1,1,1,1,1,1,1,1,3395,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3398,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,3409,3393,5519,3314,5527,1,1,5528,3314,5520,1,1,1,5519,3314,5527,1,1,1,1,1,1,3395,1,5519,1,5527,1,5519,1,5527,1,5519,1,5527,1,5519,1,3398,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,59,1,1,1,1,1,1,1,1,1,1,1,1,1,3427,1
+</data>
+ </layer>
+ <objectgroup id="7" name="SP">
+  <object id="422" gid="16388" x="0" y="352" width="16" height="16">
+   <properties>
+    <property name="Channel" value="3"/>
+    <property name="Color" type="color" value="#ff650000"/>
+    <property name="Color Blending" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="424" gid="16388" x="0" y="368" width="16" height="16">
+   <properties>
+    <property name="Channel" value="4"/>
+    <property name="Color" type="color" value="#ff114e00"/>
+    <property name="Color Blending" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="425" gid="16516" x="160" y="384" width="16" height="16"/>
+  <object id="426" gid="16516" x="192" y="384" width="16" height="16"/>
+  <object id="427" gid="16516" x="224" y="384" width="16" height="16"/>
+  <object id="428" gid="16516" x="256" y="384" width="16" height="16"/>
+  <object id="429" gid="16516" x="288" y="384" width="16" height="16"/>
+  <object id="430" gid="16516" x="320" y="384" width="16" height="16"/>
+  <object id="431" gid="16516" x="352" y="384" width="16" height="16"/>
+  <object id="432" gid="16516" x="384" y="384" width="16" height="16"/>
+  <object id="433" gid="16518" x="176" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="434" gid="16518" x="208" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="435" gid="16518" x="240" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="436" gid="16518" x="272" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="437" gid="16518" x="304" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="438" gid="16518" x="336" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="439" gid="16518" x="368" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="440" gid="16516" x="176" y="160" width="16" height="16"/>
+  <object id="441" gid="16516" x="208" y="160" width="16" height="16"/>
+  <object id="442" gid="16516" x="240" y="160" width="16" height="16"/>
+  <object id="443" gid="16516" x="272" y="160" width="16" height="16"/>
+  <object id="444" gid="16516" x="304" y="160" width="16" height="16"/>
+  <object id="445" gid="16516" x="336" y="160" width="16" height="16"/>
+  <object id="446" gid="16516" x="368" y="160" width="16" height="16"/>
+  <object id="447" gid="16516" x="400" y="160" width="16" height="16"/>
+  <object id="448" gid="16518" x="192" y="160" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="449" gid="16518" x="224" y="160" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="450" gid="16518" x="256" y="160" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="451" gid="16518" x="288" y="160" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="452" gid="16518" x="320" y="160" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="453" gid="16518" x="352" y="160" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="454" gid="16518" x="384" y="160" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="470" gid="16516" x="160" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="471" gid="16516" x="192" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="472" gid="16516" x="224" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="473" gid="16516" x="256" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="474" gid="16516" x="288" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="475" gid="16516" x="320" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="476" gid="16516" x="352" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="477" gid="16516" x="384" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="478" gid="16518" x="176" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="479" gid="16518" x="208" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="480" gid="16518" x="240" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="481" gid="16518" x="272" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="482" gid="16518" x="304" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="483" gid="16518" x="336" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="484" gid="16518" x="368" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="485" gid="16388" x="112" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="486" gid="16388" x="112" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="487" gid="16388" x="240" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="488" gid="16388" x="240" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="489" gid="16388" x="384" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="490" gid="16388" x="384" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="491" gid="16387" x="416" y="368" width="16" height="16"/>
+  <object id="492" gid="16516" x="496" y="432" width="16" height="16"/>
+  <object id="493" gid="16516" x="512" y="432" width="16" height="16"/>
+  <object id="494" gid="16516" x="528" y="432" width="16" height="16"/>
+  <object id="497" gid="16388" x="496" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="498" gid="16388" x="496" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="516" gid="16505" x="512" y="368" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="517" gid="16505" x="576" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="518" gid="16505" x="640" y="368" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="519" gid="16516" x="624" y="432" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="520" gid="16516" x="640" y="432" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="521" gid="16516" x="656" y="432" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="522" gid="16516" x="720" y="432" width="16" height="16"/>
+  <object id="523" gid="16516" x="736" y="432" width="16" height="16"/>
+  <object id="524" gid="16516" x="752" y="432" width="16" height="16"/>
+  <object id="525" gid="16505" x="736" y="368" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="538" gid="16442" x="912" y="416" width="16" height="16"/>
+  <object id="539" gid="16439" x="912" y="416" width="16" height="16"/>
+  <object id="543" gid="16428" x="1024" y="240" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="545" gid="16428" x="1024" y="224" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="546" gid="16428" x="1008" y="432" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="547" gid="16428" x="1008" y="416" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="548" gid="16428" x="1088" y="432" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="549" gid="16428" x="1088" y="416" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="552" gid="16428" x="1088" y="416" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="553" gid="16428" x="1088" y="400" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="554" gid="16428" x="1008" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="555" gid="16428" x="1008" y="336" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="556" gid="16428" x="1088" y="336" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="557" gid="16428" x="1088" y="320" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="558" gid="16428" x="1088" y="304" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="559" gid="16428" x="1088" y="288" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="560" gid="16428" x="1008" y="320" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="561" gid="16428" x="1008" y="304" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="562" gid="16428" x="1008" y="304" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="563" gid="16428" x="1008" y="288" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="564" gid="16428" x="1184" y="304" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="565" gid="16428" x="1184" y="288" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="566" gid="16428" x="1184" y="336" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="567" gid="16428" x="1184" y="320" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="568" gid="16428" x="1184" y="368" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="569" gid="16428" x="1184" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="true"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="570" gid="16428" x="1184" y="432" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="metatile ID appearance" type="int" value="3361"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="571" gid="16516" x="1088" y="384" width="16" height="16"/>
+  <object id="572" gid="16516" x="1184" y="416" width="16" height="16"/>
+  <object id="573" gid="16516" x="1184" y="384" width="16" height="16">
+   <properties>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="574" gid="16516" x="1088" y="352" width="16" height="16">
+   <properties>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="575" gid="16516" x="1008" y="400" width="16" height="16"/>
+  <object id="576" gid="16516" x="1008" y="368" width="16" height="16">
+   <properties>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="577" gid="16400" x="1136" y="384" width="16" height="16"/>
+  <object id="578" gid="16388" x="608" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="579" gid="16388" x="608" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="595" gid="16386" x="1248" y="368" width="16" height="16"/>
+  <object id="596" gid="16440" x="1248" y="368" width="16" height="16"/>
+  <object id="597" gid="16516" x="1328" y="384" width="16" height="16"/>
+  <object id="598" gid="16516" x="1360" y="384" width="16" height="16"/>
+  <object id="599" gid="16516" x="1392" y="384" width="16" height="16"/>
+  <object id="600" gid="16516" x="1424" y="384" width="16" height="16"/>
+  <object id="601" gid="16516" x="1456" y="384" width="16" height="16"/>
+  <object id="602" gid="16516" x="1488" y="384" width="16" height="16"/>
+  <object id="603" gid="16516" x="1520" y="384" width="16" height="16"/>
+  <object id="604" gid="16516" x="1552" y="384" width="16" height="16"/>
+  <object id="605" gid="16518" x="1344" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="606" gid="16518" x="1376" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="607" gid="16518" x="1408" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="608" gid="16518" x="1440" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="609" gid="16518" x="1472" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="610" gid="16518" x="1504" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="611" gid="16518" x="1536" y="384" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="612" gid="16516" x="1328" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="613" gid="16516" x="1360" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="614" gid="16516" x="1392" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="615" gid="16516" x="1424" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="616" gid="16516" x="1456" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="617" gid="16516" x="1488" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="618" gid="16516" x="1520" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="619" gid="16516" x="1552" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="620" gid="16518" x="1344" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="621" gid="16518" x="1376" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="622" gid="16518" x="1408" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="623" gid="16518" x="1440" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="624" gid="16518" x="1472" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="625" gid="16518" x="1504" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="626" gid="16518" x="1536" y="352" width="16" height="16">
+   <properties>
+    <property name="color channel" value="2"/>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="627" gid="16407" x="1328" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="629" gid="16407" x="1344" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="643" gid="16387" x="1584" y="368" width="16" height="16"/>
+  <object id="645" gid="16437" x="1584" y="368" width="16" height="16"/>
+  <object id="646" gid="16399" x="1584" y="368" width="16" height="16"/>
+  <object id="647" gid="16504" x="1049" y="432" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+   </properties>
+  </object>
+  <object id="648" gid="16505" x="1049" y="428" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="649" gid="16504" x="1048" y="331" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="650" gid="16504" x="1142" y="331" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="654" gid="16504" x="1268" y="414" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="655" gid="16504" x="1232" y="326" width="16" height="16">
+   <properties>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="656" gid="16388" x="1584" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="4"/>
+    <property name="Color" type="color" value="#ff000000"/>
+   </properties>
+  </object>
+  <object id="657" gid="16388" x="1584" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="OBJ"/>
+    <property name="Color" type="color" value="#ff000000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="665" gid="16388" x="1856" y="288" width="16" height="16">
+   <properties>
+    <property name="Channel" value="OBJ"/>
+    <property name="Color" type="color" value="#fffffcfb"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="666" gid="16388" x="1696" y="208" width="16" height="16">
+   <properties>
+    <property name="Channel" value="3"/>
+    <property name="Color" type="color" value="#ff00ffff"/>
+   </properties>
+  </object>
+  <object id="667" gid="16407" x="1360" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="668" gid="16407" x="1376" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="669" gid="16407" x="1392" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="670" gid="16407" x="1408" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="671" gid="16407" x="1424" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="672" gid="16407" x="1440" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="673" gid="16407" x="1456" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="674" gid="16407" x="1472" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="675" gid="16407" x="1488" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="676" gid="16407" x="1504" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="677" gid="16407" x="1520" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="678" gid="16407" x="1536" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="679" gid="16516" x="1552" y="352" width="16" height="16">
+   <properties>
+    <property name="enable rotation" type="bool" value="false"/>
+    <property name="hflip" type="bool" value="false"/>
+    <property name="vflip" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="680" gid="16407" x="1552" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="681" gid="16407" x="160" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="682" gid="16407" x="176" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="683" gid="16407" x="192" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="684" gid="16407" x="208" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="685" gid="16407" x="224" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="686" gid="16407" x="240" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="687" gid="16407" x="256" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="688" gid="16407" x="272" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="689" gid="16407" x="288" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="690" gid="16407" x="304" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="691" gid="16407" x="320" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="692" gid="16407" x="336" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="693" gid="16407" x="352" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="694" gid="16407" x="368" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="2"/>
+   </properties>
+  </object>
+  <object id="695" gid="16407" x="384" y="368" width="16" height="16">
+   <properties>
+    <property name="bg layer" value="2"/>
+    <property name="color channel" value="1"/>
+   </properties>
+  </object>
+  <object id="697" gid="16388" x="720" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="698" gid="16388" x="720" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="699" gid="16388" x="832" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="700" gid="16388" x="832" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="701" gid="16388" x="928" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="702" gid="16388" x="928" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="703" gid="16388" x="1008" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="704" gid="16388" x="1008" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="709" gid="16388" x="1184" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="710" gid="16388" x="1184" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="711" gid="16388" x="1408" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="712" gid="16388" x="1408" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="713" gid="16388" x="1504" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="714" gid="16388" x="1504" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="715" gid="16388" x="1616" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="716" gid="16388" x="1616" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="717" gid="16388" x="1744" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="718" gid="16388" x="1744" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="719" gid="16388" x="1856" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="720" gid="16388" x="1856" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="721" gid="16388" x="1952" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="722" gid="16388" x="1952" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="723" gid="16388" x="2064" y="272" width="16" height="16">
+   <properties>
+    <property name="Channel" value="2"/>
+    <property name="Color" type="color" value="#ff37ff00"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+  <object id="724" gid="16388" x="2064" y="256" width="16" height="16">
+   <properties>
+    <property name="Channel" value="1"/>
+    <property name="Color" type="color" value="#ffff0000"/>
+    <property name="Frames" type="int" value="30"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

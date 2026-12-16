@@ -25,6 +25,7 @@ levels=(
   sonar
   retray
   invisontrack
+  xmaschallenge
   leveleasy
   endofline
   dorabaebasic
