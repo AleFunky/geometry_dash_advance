@@ -1932,299 +1932,299 @@ dorabaedifficult4_spr_data:
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
 @ Object 316
-   .hword 0x0 @ delta x
-   .hword 0x1c0 @ y
+   .hword 0x10 @ delta x
+   .hword 0x1d0 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
 @ Object 317
    .hword 0x0 @ delta x
-   .hword 0x1c0 @ y
+   .hword 0x1d0 @ y
    .hword 0x86 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
 @ Object 318
    .hword 0x10 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x85 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
-   .hword 0x0 @ z index 0
-@ Object 319
-   .hword 0x10 @ delta x
    .hword 0x190 @ y
    .hword 0x85 @ type
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 320
+@ Object 319
    .hword 0x0 @ delta x
    .hword 0x190 @ y
    .hword 0x86 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
-@ Object 321
-   .hword 0x0 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x85 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
-   .hword 0x0 @ z index 0
-@ Object 322
-   .hword 0x10 @ delta x
-   .hword 0x1a0 @ y
-   .hword 0x85 @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 323
-   .hword 0x0 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x85 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
-   .hword 0x0 @ z index 0
-@ Object 324
-   .hword 0x10 @ delta x
-   .hword 0x1a0 @ y
-   .hword 0x85 @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 325
+@ Object 320
    .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 321
+   .hword 0x10 @ delta x
+   .hword 0x1a0 @ y
+   .hword 0x85 @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
+   .hword 0x0 @ z index 0
+@ Object 322
+   .hword 0x0 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x85 @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 323
+   .hword 0x10 @ delta x
+   .hword 0x1a0 @ y
+   .hword 0x85 @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
+   .hword 0x0 @ z index 0
+@ Object 324
+   .hword 0x0 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x85 @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 325
+   .hword 0x10 @ delta x
+   .hword 0x1a0 @ y
+   .hword 0x85 @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
 @ Object 326
    .hword 0x0 @ delta x
-   .hword 0x1d0 @ y
+   .hword 0x1e0 @ y
+   .hword 0x85 @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 327
+   .hword 0x0 @ delta x
+   .hword 0x1e0 @ y
    .hword 0x86 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 327
-   .hword 0x10 @ delta x
-   .hword 0x1a0 @ y
-   .hword 0x85 @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x0 @ z index 0
 @ Object 328
-   .hword 0x0 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x85 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
-   .hword 0x0 @ z index 0
-@ Object 329
    .hword 0x10 @ delta x
    .hword 0x1a0 @ y
    .hword 0x86 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
-@ Object 330
+@ Object 329
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0x85 @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 331
+@ Object 330
    .hword 0x0 @ delta x
-   .hword 0x1d0 @ y
+   .hword 0x1e0 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
-@ Object 332
+@ Object 331
    .hword 0x10 @ delta x
    .hword 0x1b0 @ y
    .hword 0x85 @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 333
+@ Object 332
    .hword 0x0 @ delta x
-   .hword 0x1d0 @ y
+   .hword 0x1e0 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
-@ Object 334
+@ Object 333
    .hword 0x10 @ delta x
    .hword 0x150 @ y
    .hword 0x3 @ type
    .hword 0xf6 @ changes OBJ for 30 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 335
+@ Object 334
    .hword 0x0 @ delta x
    .hword 0x160 @ y
    .hword 0x3 @ type
    .hword 0xf0 @ changes 1 for 30 frames
    .hword 0x3e0 @ color
    .hword 0x20 @ doesn't copy any channel blending normal trigger
-@ Object 336
+@ Object 335
    .hword 0x0 @ delta x
    .hword 0x1b0 @ y
    .hword 0x85 @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 337
+@ Object 336
    .hword 0x0 @ delta x
    .hword 0x1e0 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 337
+   .hword 0x10 @ delta x
+   .hword 0x1b0 @ y
+   .hword 0x85 @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
 @ Object 338
    .hword 0x0 @ delta x
-   .hword 0x1e0 @ y
+   .hword 0x1f0 @ y
+   .hword 0x85 @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 339
+   .hword 0x0 @ delta x
+   .hword 0x1f0 @ y
    .hword 0x86 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 339
+@ Object 340
    .hword 0x10 @ delta x
    .hword 0x1b0 @ y
-   .hword 0x85 @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 340
-   .hword 0x0 @ delta x
-   .hword 0x1e0 @ y
-   .hword 0x85 @ type
+   .hword 0x86 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
 @ Object 341
-   .hword 0x10 @ delta x
+   .hword 0x0 @ delta x
    .hword 0x1b0 @ y
-   .hword 0x86 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x85 @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
 @ Object 342
    .hword 0x0 @ delta x
-   .hword 0x1b0 @ y
+   .hword 0x1f0 @ y
    .hword 0x85 @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
 @ Object 343
-   .hword 0x0 @ delta x
-   .hword 0x1e0 @ y
+   .hword 0x10 @ delta x
+   .hword 0x1c0 @ y
    .hword 0x85 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0x0 @ z index 0
 @ Object 344
-   .hword 0x10 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x85 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 345
-   .hword 0x0 @ delta x
-   .hword 0x1e0 @ y
-   .hword 0x85 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
-   .hword 0x0 @ z index 0
-@ Object 346
-   .hword 0x10 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x85 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 347
    .hword 0x0 @ delta x
    .hword 0x1f0 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 345
+   .hword 0x10 @ delta x
+   .hword 0x1c0 @ y
+   .hword 0x85 @ type
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0x0 @ z index 0
+@ Object 346
+   .hword 0x0 @ delta x
+   .hword 0x1f0 @ y
+   .hword 0x85 @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 347
+   .hword 0x10 @ delta x
+   .hword 0x1c0 @ y
+   .hword 0x85 @ type
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0x0 @ z index 0
 @ Object 348
    .hword 0x0 @ delta x
-   .hword 0x1f0 @ y
-   .hword 0x86 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 349
-   .hword 0x10 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x85 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 350
-   .hword 0x0 @ delta x
-   .hword 0x1f0 @ y
+   .hword 0x200 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
-@ Object 351
+@ Object 349
+   .hword 0x0 @ delta x
+   .hword 0x200 @ y
+   .hword 0x86 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 350
    .hword 0x10 @ delta x
    .hword 0x1c0 @ y
    .hword 0x85 @ type
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0x0 @ z index 0
+@ Object 351
+   .hword 0x0 @ delta x
+   .hword 0x1c0 @ y
+   .hword 0x86 @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
 @ Object 352
    .hword 0x0 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x86 @ type
+   .hword 0x200 @ y
+   .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
 @ Object 353
-   .hword 0x0 @ delta x
-   .hword 0x1f0 @ y
+   .hword 0x10 @ delta x
+   .hword 0x1d0 @ y
    .hword 0x85 @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
 @ Object 354
-   .hword 0x10 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x85 @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 355
    .hword 0x0 @ delta x
-   .hword 0x1f0 @ y
+   .hword 0x200 @ y
    .hword 0x85 @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x0 @ z index 0
-@ Object 356
+@ Object 355
    .hword 0x10 @ delta x
    .hword 0x1d0 @ y
    .hword 0x85 @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 357
+@ Object 356
    .hword 0x0 @ delta x
    .hword 0x200 @ y
-   .hword 0x86 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x85 @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x0 @ z index 0
+@ Object 357
+   .hword 0x10 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x85 @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
 @ Object 358
    .hword 0x0 @ delta x
-   .hword 0x200 @ y
-   .hword 0x85 @ type
+   .hword 0x210 @ y
+   .hword 0x86 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
 @ Object 359
-   .hword 0x10 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x85 @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x0 @ z index 0
-@ Object 360
    .hword 0x0 @ delta x
-   .hword 0x200 @ y
+   .hword 0x210 @ y
    .hword 0x85 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 361
+@ Object 360
    .hword 0x10 @ delta x
    .hword 0x1d0 @ y
    .hword 0x85 @ type
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 362
+@ Object 361
    .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x86 @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 363
+@ Object 362
    .hword 0x0 @ delta x
-   .hword 0x200 @ y
+   .hword 0x210 @ y
    .hword 0x85 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 364
+@ Object 363
    .hword 0x10 @ delta x
    .hword 0x1f0 @ y
    .hword 0xe @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 364
+   .hword 0x0 @ delta x
+   .hword 0x210 @ y
+   .hword 0x85 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
 @ Object 365
