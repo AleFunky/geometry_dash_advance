@@ -11,7 +11,7 @@ Join our Discord: [CLICK HERE](https://discord.gg/Yh6JrS7eSU)
 Download latest stable version: [CLICK HERE](https://github.com/AleFunky/geometry_dash_advance/releases)
 
 ## Nightly builds
-If you want to access to developer builds, you can download the latest nightly build (unstable): [CLICK HERE](https://nightly.link/AleFunky/geometry_dash_advance/workflows/main/main/gd-adv.zip)
+If you want to access to developer builds, you can download the latest nightly build (unstable): [CLICK HERE](https://github.com/AleFunky/geometry_dash_advance/releases/tag/nightly)
 
 # Credits
 
