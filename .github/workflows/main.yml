@@ -21,6 +21,20 @@ jobs:
         run: |
           mkdir -p out/rom
           cp build/gd_adv.gba out/rom
+      - name: Create or update nightly release
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: nightly
+          name: Nightly Build
+          body: |
+            Latest nightly build from commit ${{ github.sha }}
+          prerelease: true
+          make_latest: true
+          files: |
+            out/rom/*
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish build to GH Actions
         uses: actions/upload-artifact@v4
         with:
