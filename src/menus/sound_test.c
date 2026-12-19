@@ -36,7 +36,7 @@ ROM_DATA char *sound_test_songs_names[] = {
     "STAY INSIDE ME",
     "STEREO MADNESS 2",
     "GOLDEN HAZE",
-    "XMAS CHALLENGE (SNOW)",
+    "SNOW RETRO REMIX",
     "CLOWN PARTY",
     "SELECT PAYMENT TYPE",
     "GROUND TO SPACE",
