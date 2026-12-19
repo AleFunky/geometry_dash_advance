@@ -37,6 +37,7 @@ py export_levels.py^
  goldenclub^
  squareadv^
  selectpaymenttype^
+ jollyretrochristmas^
  storymadness^
  groundtospace^
  one^
