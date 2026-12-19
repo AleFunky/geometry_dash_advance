@@ -33,7 +33,7 @@ If you want to access to developer builds, you can download the latest nightly b
 |RetrosGaming|levels|
 |Carlossasuke|levels|
 |Nicolestarlight|music|
-|Xamix|music|
+|[Xamix](https://github.com/XamixGd)|music|
 |[Sotos_24](https://github.com/Soteris24)|music|
 |Redgd|graphics|
 
