@@ -30,6 +30,7 @@ If you want to access to developer builds, you can download the latest nightly b
 |[SeaGlowingPro](https://github.com/SeaGlowingPro)|levels|
 |Crafty Jumper|music and levels (Select Payment Type, Pyrophoric)|
 |YourLocalProgrammer|levels|
+|[Finntendo](https://github.com/fwilbanks238)|levels|
 |RetrosGaming|levels|
 |Carlossasuke|levels|
 |Nicolestarlight|music|
