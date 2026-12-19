@@ -37,6 +37,7 @@ levels=(
   goldenclub
   squareadv
   selectpaymenttype
+  jollyretrochristmas
   storymadness
   groundtospace
   one

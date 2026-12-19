@@ -1,0 +1,4 @@
+// Level Data Header
+#define JOLLYRETROCHRISTMAS_l1_TOTAL_BLOCKS 32640
+#define JOLLYRETROCHRISTMAS_l1_RLE_DATA_SIZE 11716
+extern const unsigned short jollyretrochristmas_l1_level_data[JOLLYRETROCHRISTMAS_l1_RLE_DATA_SIZE];
