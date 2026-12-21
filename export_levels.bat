@@ -59,6 +59,7 @@ py export_levels.py^
  dorabaedifficult4^
  dorabaedifficult2^
  watertemple^
+ cantlettroll^
  acropolis^
  kaleidoscopic^
  everyend^

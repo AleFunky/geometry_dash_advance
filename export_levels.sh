@@ -59,6 +59,7 @@ levels=(
   dorabaedifficult4
   dorabaedifficult2
   watertemple
+  cantlettroll
   acropolis
   kaleidoscopic
   everyend

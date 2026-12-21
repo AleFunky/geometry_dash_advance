@@ -499,8 +499,16 @@
 #include "watertemple/SP.h"
 #include "watertemple/properties.h"
 
+// cantlettroll
+#define cantlettroll_ID 58
+
+#include "cantlettroll/l1.h"
+#include "cantlettroll/l2.h"
+#include "cantlettroll/SP.h"
+#include "cantlettroll/properties.h"
+
 // acropolis
-#define acropolis_ID 58
+#define acropolis_ID 59
 
 #include "acropolis/l1.h"
 #include "acropolis/l2.h"
@@ -508,7 +516,7 @@
 #include "acropolis/properties.h"
 
 // kaleidoscopic
-#define kaleidoscopic_ID 59
+#define kaleidoscopic_ID 60
 
 #include "kaleidoscopic/l1.h"
 #include "kaleidoscopic/l2.h"
@@ -516,7 +524,7 @@
 #include "kaleidoscopic/properties.h"
 
 // everyend
-#define everyend_ID 60
+#define everyend_ID 61
 
 #include "everyend/l1.h"
 #include "everyend/l2.h"
@@ -524,7 +532,7 @@
 #include "everyend/properties.h"
 
 // test
-#define test_ID 61
+#define test_ID 62
 
 #include "test/l1.h"
 #include "test/l2.h"
@@ -532,7 +540,7 @@
 #include "test/properties.h"
 
 // test2
-#define test2_ID 62
+#define test2_ID 63
 
 #include "test2/l1.h"
 #include "test2/l2.h"
@@ -540,13 +548,13 @@
 #include "test2/properties.h"
 
 // endless
-#define endless_ID 63
+#define endless_ID 64
 
 #include "endless/l1.h"
 #include "endless/l2.h"
 #include "endless/SP.h"
 #include "endless/properties.h"
 
-#define LEVEL_COUNT 64
+#define LEVEL_COUNT 65
 extern ROM_DATA const u16 *level_defines[][4];
 extern ROM_DATA const u8 *level_names[];
