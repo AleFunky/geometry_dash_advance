@@ -1,3 +1,3 @@
 // Sprite data Header
-#define JOLLYRETROCHRISTMAS_TOTAL_SPR 974
+#define JOLLYRETROCHRISTMAS_TOTAL_SPR 981
 extern const unsigned short jollyretrochristmas_spr_data[(JOLLYRETROCHRISTMAS_TOTAL_SPR * 2) + 1];

@@ -2991,1011 +2991,1007 @@ jollyretrochristmas_spr_data:
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
 @ Object 475
+   .hword 0x0 @ delta x
+   .hword 0x1f0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5729 @ metatile ID appareance
+@ Object 476
    .hword 0x10 @ delta x
    .hword 0x1a0 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 476
-   .hword 0x20 @ delta x
+@ Object 477
+   .hword 0x0 @ delta x
+   .hword 0x1f0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5729 @ metatile ID appareance
+@ Object 478
+   .hword 0x10 @ delta x
+   .hword 0x1f0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5729 @ metatile ID appareance
+@ Object 479
+   .hword 0x10 @ delta x
    .hword 0x1c0 @ y
    .hword 0x9 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 477
+@ Object 480
    .hword 0x0 @ delta x
    .hword 0x1c0 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 478
+@ Object 481
+   .hword 0x0 @ delta x
+   .hword 0x1f0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5736 @ metatile ID appareance
+@ Object 482
    .hword 0x10 @ delta x
    .hword 0x140 @ y
    .hword 0x51 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 479
-   .hword 0x0 @ delta x
-   .hword 0x1f8 @ y
-   .hword 0x2c @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 541 @ metatile ID appareance
-@ Object 480
+@ Object 483
    .hword 0x30 @ delta x
    .hword 0x168 @ y
    .hword 0x9 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 481
+@ Object 484
    .hword 0x20 @ delta x
    .hword 0x130 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 482
+@ Object 485
    .hword 0x40 @ delta x
    .hword 0x140 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 483
+@ Object 486
    .hword 0x0 @ delta x
    .hword 0x150 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x231 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 484
+@ Object 487
    .hword 0x8 @ delta x
    .hword 0x150 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 485
+@ Object 488
    .hword 0x18 @ delta x
    .hword 0x150 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x1f0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 486
+@ Object 489
    .hword 0x0 @ delta x
    .hword 0x1c8 @ y
    .hword 0x15 @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 487
+@ Object 490
    .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x4d @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 488
+@ Object 491
    .hword 0x13 @ delta x
    .hword 0x1d0 @ y
    .hword 0x22 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 489
+@ Object 492
    .hword 0x1d @ delta x
    .hword 0x148 @ y
    .hword 0x50 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 490
+@ Object 493
    .hword 0x50 @ delta x
    .hword 0x130 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 491
+@ Object 494
    .hword 0x10 @ delta x
    .hword 0x1d8 @ y
    .hword 0x15 @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 492
+@ Object 495
    .hword 0x0 @ delta x
    .hword 0x1e0 @ y
    .hword 0x4d @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 493
+@ Object 496
    .hword 0x1c @ delta x
    .hword 0x1e0 @ y
    .hword 0x22 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 494
+@ Object 497
    .hword 0x14 @ delta x
    .hword 0x160 @ y
    .hword 0x51 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 495
+@ Object 498
    .hword 0x40 @ delta x
    .hword 0x150 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 496
+@ Object 499
    .hword 0x8 @ delta x
    .hword 0x1e0 @ y
    .hword 0x2b @ type
    .hword 0x18 @ bg layer 3   z index 0 
    .hword 893 @ metatile ID appareance
-@ Object 497
+@ Object 500
    .hword 0x8 @ delta x
    .hword 0x1e0 @ y
    .hword 0xa @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 498
+@ Object 501
    .hword 0x30 @ delta x
    .hword 0x180 @ y
    .hword 0x50 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 499
+@ Object 502
    .hword 0x20 @ delta x
    .hword 0x1d0 @ y
    .hword 0x9 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 500
+@ Object 503
    .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 501
+@ Object 504
    .hword 0x20 @ delta x
    .hword 0x170 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 502
+@ Object 505
    .hword 0x20 @ delta x
    .hword 0x130 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 503
+@ Object 506
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0x51 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 504
+@ Object 507
    .hword 0x10 @ delta x
    .hword 0x1e0 @ y
    .hword 0x10 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 505
+@ Object 508
    .hword 0x0 @ delta x
    .hword 0x1e0 @ y
    .hword 0x76 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 506
+@ Object 509
    .hword 0x10 @ delta x
    .hword 0x160 @ y
    .hword 0x50 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 507
+@ Object 510
    .hword 0x20 @ delta x
    .hword 0x120 @ y
    .hword 0x50 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 508
+@ Object 511
    .hword 0x10 @ delta x
    .hword 0x180 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 509
+@ Object 512
    .hword 0x10 @ delta x
    .hword 0xf0 @ y
    .hword 0xe @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x0 @ z index 0
    .hword 49152 @ rotation
-@ Object 510
+@ Object 513
    .hword 0x10 @ delta x
    .hword 0xc0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 511
+@ Object 514
    .hword 0x8 @ delta x
    .hword 0x1e0 @ y
    .hword 0x2b @ type
    .hword 0x18 @ bg layer 3   z index 0 
    .hword 893 @ metatile ID appareance
-@ Object 512
+@ Object 515
    .hword 0x8 @ delta x
    .hword 0x120 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 513
+@ Object 516
    .hword 0x0 @ delta x
    .hword 0x160 @ y
    .hword 0x51 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 514
+@ Object 517
    .hword 0x20 @ delta x
    .hword 0xe0 @ y
    .hword 0x51 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 515
+@ Object 518
    .hword 0x0 @ delta x
    .hword 0x130 @ y
    .hword 0xf @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x0 @ z index 0
    .hword 16384 @ rotation
-@ Object 516
+@ Object 519
    .hword 0x20 @ delta x
    .hword 0x1c0 @ y
    .hword 0x15 @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 517
+@ Object 520
    .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x59 @ type
    .hword 0x10 @ coin 0 bg layer 2 non rotated   
    .hword 0x0 @ z index 0
-@ Object 518
+@ Object 521
    .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 519
+@ Object 522
    .hword 0x20 @ delta x
    .hword 0xf0 @ y
    .hword 0xe @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x0 @ z index 0
    .hword 49152 @ rotation
-@ Object 520
+@ Object 523
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x51 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 521
+@ Object 524
    .hword 0x20 @ delta x
    .hword 0xd0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 522
+@ Object 525
    .hword 0x20 @ delta x
    .hword 0x1b0 @ y
    .hword 0x15 @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 523
+@ Object 526
    .hword 0x48 @ delta x
    .hword 0x1c0 @ y
    .hword 0x2b @ type
    .hword 0x18 @ bg layer 3   z index 0 
    .hword 893 @ metatile ID appareance
-@ Object 524
+@ Object 527
    .hword 0x38 @ delta x
    .hword 0xf0 @ y
    .hword 0x2b @ type
    .hword 0x18 @ bg layer 3   z index 0 
    .hword 7309 @ metatile ID appareance
-@ Object 525
+@ Object 528
    .hword 0x20 @ delta x
    .hword 0xf0 @ y
    .hword 0x2b @ type
    .hword 0x18 @ bg layer 3   z index 0 
    .hword 7309 @ metatile ID appareance
-@ Object 526
+@ Object 529
    .hword 0x70 @ delta x
    .hword 0x180 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x3ff @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 527
+@ Object 530
    .hword 0x0 @ delta x
    .hword 0x190 @ y
    .hword 0x3 @ type
    .hword 0x4 @ changes BG for 0 frames
    .hword 0x7dad @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 528
+@ Object 531
    .hword 0x0 @ delta x
    .hword 0x1b0 @ y
    .hword 0x36 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 529
+@ Object 532
    .hword 0x20 @ delta x
    .hword 0x190 @ y
    .hword 0x3 @ type
    .hword 0x4 @ changes BG for 0 frames
    .hword 0x7d2f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 530
+@ Object 533
    .hword 0x60 @ delta x
    .hword 0x1a0 @ y
    .hword 0x9 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 531
-   .hword 0x0 @ delta x
-   .hword 0x1a0 @ y
-   .hword 0x76 @ type
-   .hword 0x10 @ bg layer 2 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 532
-   .hword 0xa0 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x4e @ type
-   .hword 0x10 @ bg layer 2 non rotated   
-   .hword 0x40 @ z index 0 pal 1
-@ Object 533
-   .hword 0x30 @ delta x
-   .hword 0x1a0 @ y
-   .hword 0x12 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
 @ Object 534
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0x76 @ type
-   .hword 0x18 @ bg layer 3 non rotated   
+   .hword 0x10 @ bg layer 2 non rotated   
    .hword 0xc0 @ z index 0 pal 3
 @ Object 535
+   .hword 0xa0 @ delta x
+   .hword 0x1c0 @ y
+   .hword 0x4e @ type
+   .hword 0x10 @ bg layer 2 non rotated   
+   .hword 0x40 @ z index 0 pal 1
+@ Object 536
+   .hword 0x30 @ delta x
+   .hword 0x1a0 @ y
+   .hword 0x12 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 537
+   .hword 0x0 @ delta x
+   .hword 0x1a0 @ y
+   .hword 0x76 @ type
+   .hword 0x18 @ bg layer 3 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 538
    .hword 0x50 @ delta x
    .hword 0x1b0 @ y
    .hword 0xa @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 536
+@ Object 539
    .hword 0x10 @ delta x
    .hword 0x1b0 @ y
    .hword 0xa @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 537
+@ Object 540
    .hword 0x70 @ delta x
    .hword 0x1a0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 538
+@ Object 541
    .hword 0x48 @ delta x
    .hword 0x190 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 539
+@ Object 542
    .hword 0x10 @ delta x
    .hword 0x190 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 540
+@ Object 543
    .hword 0x38 @ delta x
    .hword 0x1a0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 541
+@ Object 544
    .hword 0x1d @ delta x
    .hword 0x1b0 @ y
    .hword 0x9c @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 542
+@ Object 545
    .hword 0x6 @ delta x
    .hword 0x1b0 @ y
    .hword 0x9c @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 543
+@ Object 546
    .hword 0x15 @ delta x
    .hword 0x190 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 544
+@ Object 547
    .hword 0x10 @ delta x
    .hword 0x190 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 545
+@ Object 548
    .hword 0x34 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 546
+@ Object 549
    .hword 0x8 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 547
+@ Object 550
    .hword 0xc @ delta x
    .hword 0x1d0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 548
-   .hword 0xc @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 549
-   .hword 0x4 @ delta x
-   .hword 0x190 @ y
-   .hword 0xa2 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 550
-   .hword 0x4 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
 @ Object 551
-   .hword 0x8 @ delta x
+   .hword 0xc @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
 @ Object 552
-   .hword 0x8 @ delta x
+   .hword 0x4 @ delta x
+   .hword 0x190 @ y
+   .hword 0xa2 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 553
+   .hword 0x4 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 553
-   .hword 0x18 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
 @ Object 554
    .hword 0x8 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
-@ Object 555
-   .hword 0x28 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 556
+@ Object 555
    .hword 0x8 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
+@ Object 556
+   .hword 0xc @ delta x
+   .hword 0x1e0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5729 @ metatile ID appareance
 @ Object 557
+   .hword 0xc @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 558
+   .hword 0x4 @ delta x
+   .hword 0x1e0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5729 @ metatile ID appareance
+@ Object 559
+   .hword 0x4 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 560
+   .hword 0xc @ delta x
+   .hword 0x1e0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5729 @ metatile ID appareance
+@ Object 561
+   .hword 0x10 @ delta x
+   .hword 0x1e0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5729 @ metatile ID appareance
+@ Object 562
+   .hword 0xc @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 563
+   .hword 0x8 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 564
    .hword 0x19 @ delta x
    .hword 0x1c0 @ y
    .hword 0x9c @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 558
+@ Object 565
    .hword 0x6 @ delta x
    .hword 0x1c0 @ y
    .hword 0x9c @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 559
+@ Object 566
    .hword 0xa @ delta x
    .hword 0x1c0 @ y
    .hword 0x9c @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 560
+@ Object 567
    .hword 0x3 @ delta x
    .hword 0x160 @ y
    .hword 0xa2 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 561
+@ Object 568
    .hword 0x3 @ delta x
    .hword 0x1c0 @ y
    .hword 0x9c @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 562
+@ Object 569
    .hword 0xd @ delta x
    .hword 0x1d0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 563
+@ Object 570
    .hword 0x40 @ delta x
    .hword 0x1b0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 564
+@ Object 571
    .hword 0xd0 @ delta x
    .hword 0x190 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 565
+@ Object 572
    .hword 0x30 @ delta x
    .hword 0x1a0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 566
+@ Object 573
    .hword 0x60 @ delta x
    .hword 0x1b0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 567
+@ Object 574
    .hword 0x40 @ delta x
    .hword 0x190 @ y
    .hword 0x12 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 568
+@ Object 575
    .hword 0x0 @ delta x
    .hword 0x190 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 569
+@ Object 576
    .hword 0xc @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 570
+@ Object 577
    .hword 0x8 @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 571
+@ Object 578
    .hword 0x8 @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 572
+@ Object 579
    .hword 0x8 @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 573
+@ Object 580
    .hword 0xc @ delta x
    .hword 0x180 @ y
    .hword 0x12 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 574
+@ Object 581
    .hword 0x0 @ delta x
    .hword 0x180 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 575
+@ Object 582
    .hword 0x1c @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 576
+@ Object 583
    .hword 0x8 @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 577
+@ Object 584
    .hword 0x2c @ delta x
    .hword 0x1b0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 578
+@ Object 585
    .hword 0x48 @ delta x
    .hword 0x1a8 @ y
    .hword 0x1b @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 579
+@ Object 586
    .hword 0x8 @ delta x
    .hword 0x190 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 580
+@ Object 587
    .hword 0x28 @ delta x
    .hword 0x1b0 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 1008 @ metatile ID appareance
-@ Object 581
+@ Object 588
    .hword 0x78 @ delta x
    .hword 0x1b0 @ y
    .hword 0x4e @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 582
+@ Object 589
    .hword 0x23 @ delta x
    .hword 0x1b0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 583
+@ Object 590
    .hword 0x1a @ delta x
    .hword 0x1b0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 584
+@ Object 591
    .hword 0x63 @ delta x
    .hword 0x1b0 @ y
    .hword 0xa @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 585
+@ Object 592
    .hword 0x28 @ delta x
    .hword 0x1b0 @ y
    .hword 0x4 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 586
+@ Object 593
    .hword 0x48 @ delta x
    .hword 0x1b0 @ y
    .hword 0x4e @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 587
+@ Object 594
    .hword 0x1c @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 588
+@ Object 595
    .hword 0x8 @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 589
+@ Object 596
    .hword 0xc @ delta x
    .hword 0x1c0 @ y
    .hword 0x5 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 590
+@ Object 597
    .hword 0xc @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 591
+@ Object 598
    .hword 0x8 @ delta x
    .hword 0x1c0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 592
+@ Object 599
    .hword 0x2c @ delta x
    .hword 0x1b0 @ y
    .hword 0x4e @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 593
+@ Object 600
    .hword 0x20 @ delta x
    .hword 0x170 @ y
    .hword 0x3 @ type
    .hword 0x6 @ changes OBJ for 0 frames
    .hword 0x5ad6 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 594
+@ Object 601
    .hword 0x0 @ delta x
    .hword 0x180 @ y
    .hword 0x3 @ type
    .hword 0x4 @ changes BG for 0 frames
    .hword 0x2df @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 595
+@ Object 602
    .hword 0x20 @ delta x
    .hword 0x170 @ y
    .hword 0x3 @ type
    .hword 0x6 @ changes OBJ for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 596
+@ Object 603
    .hword 0x0 @ delta x
    .hword 0x180 @ y
    .hword 0x3 @ type
    .hword 0x4 @ changes BG for 0 frames
    .hword 0x257 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 597
+@ Object 604
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0x1a @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 598
+@ Object 605
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0x37 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 599
+@ Object 606
    .hword 0x1d @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 600
+@ Object 607
    .hword 0x6 @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 601
+@ Object 608
    .hword 0x1d @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 602
+@ Object 609
    .hword 0x10 @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 603
+@ Object 610
    .hword 0x20 @ delta x
    .hword 0x1a0 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 604
+@ Object 611
    .hword 0x0 @ delta x
    .hword 0x1b0 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 605
+@ Object 612
    .hword 0x50 @ delta x
    .hword 0x1b8 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 606
+@ Object 613
    .hword 0x0 @ delta x
    .hword 0x1c0 @ y
    .hword 0x4d @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 607
+@ Object 614
    .hword 0x10 @ delta x
    .hword 0x1a0 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 608
+@ Object 615
    .hword 0x0 @ delta x
    .hword 0x1b0 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 609
+@ Object 616
    .hword 0x60 @ delta x
    .hword 0x1a0 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 610
+@ Object 617
    .hword 0x0 @ delta x
    .hword 0x1b0 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 611
+@ Object 618
    .hword 0x1d @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 612
+@ Object 619
    .hword 0x6 @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 613
+@ Object 620
    .hword 0xa @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 614
+@ Object 621
    .hword 0x6 @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 615
+@ Object 622
    .hword 0xd @ delta x
    .hword 0x180 @ y
    .hword 0x9 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 616
+@ Object 623
    .hword 0x0 @ delta x
    .hword 0x180 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 617
+@ Object 624
    .hword 0xc @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 618
-   .hword 0x8 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
-@ Object 619
-   .hword 0x8 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 620
-   .hword 0x4 @ delta x
-   .hword 0x1a0 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 621
-   .hword 0x0 @ delta x
-   .hword 0x1b0 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 622
-   .hword 0x4 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
-@ Object 623
-   .hword 0x8 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 624
-   .hword 0x8 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
 @ Object 625
    .hword 0x8 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
+   .hword 0x140 @ z index 0 pal 5
 @ Object 626
    .hword 0x8 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
+   .hword 0xc0 @ z index 0 pal 3
 @ Object 627
+   .hword 0x4 @ delta x
+   .hword 0x1a0 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 628
+   .hword 0x0 @ delta x
+   .hword 0x1b0 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 629
+   .hword 0x4 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 630
+   .hword 0x8 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 631
+   .hword 0x8 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 632
+   .hword 0x8 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 633
+   .hword 0x8 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 634
    .hword 0xc @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 628
+@ Object 635
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0x12 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 629
+@ Object 636
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 630
+@ Object 637
    .hword 0x10 @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 631
-   .hword 0x20 @ delta x
-   .hword 0x130 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 632
-   .hword 0x0 @ delta x
-   .hword 0x140 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 633
-   .hword 0x0 @ delta x
-   .hword 0x1b0 @ y
-   .hword 0xa0 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 634
-   .hword 0x0 @ delta x
-   .hword 0x1b0 @ y
-   .hword 0x76 @ type
-   .hword 0x10 @ bg layer 2 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 635
-   .hword 0x60 @ delta x
-   .hword 0x130 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 636
-   .hword 0x0 @ delta x
-   .hword 0x140 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 637
-   .hword 0x5c @ delta x
-   .hword 0x180 @ y
-   .hword 0x87 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0xc0 @ z index 0 pal 3
 @ Object 638
-   .hword 0x4 @ delta x
+   .hword 0x20 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
@@ -4009,49 +4005,53 @@ jollyretrochristmas_spr_data:
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 640
-   .hword 0x4 @ delta x
-   .hword 0x180 @ y
-   .hword 0x87 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0x140 @ z index 0 pal 5
-@ Object 641
-   .hword 0x8 @ delta x
-   .hword 0x180 @ y
-   .hword 0x87 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 642
-   .hword 0x4 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0xa @ type
+   .hword 0x0 @ delta x
+   .hword 0x1b0 @ y
+   .hword 0xa0 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
+@ Object 641
+   .hword 0x0 @ delta x
+   .hword 0x1b0 @ y
+   .hword 0x76 @ type
+   .hword 0x10 @ bg layer 2 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 642
+   .hword 0x60 @ delta x
+   .hword 0x130 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 643
-   .hword 0x4 @ delta x
-   .hword 0x180 @ y
-   .hword 0x87 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0x140 @ z index 0 pal 5
+   .hword 0x0 @ delta x
+   .hword 0x140 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 644
-   .hword 0x8 @ delta x
+   .hword 0x5c @ delta x
    .hword 0x180 @ y
    .hword 0x87 @ type
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0xc0 @ z index 0 pal 3
 @ Object 645
-   .hword 0x8 @ delta x
-   .hword 0x180 @ y
-   .hword 0x87 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0x140 @ z index 0 pal 5
+   .hword 0x4 @ delta x
+   .hword 0x130 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 646
-   .hword 0x8 @ delta x
-   .hword 0x180 @ y
-   .hword 0x87 @ type
-   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
-   .hword 0xc0 @ z index 0 pal 3
+   .hword 0x0 @ delta x
+   .hword 0x140 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 647
-   .hword 0x8 @ delta x
+   .hword 0x4 @ delta x
    .hword 0x180 @ y
    .hword 0x87 @ type
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
@@ -4063,171 +4063,167 @@ jollyretrochristmas_spr_data:
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0xc0 @ z index 0 pal 3
 @ Object 649
-   .hword 0x0 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
+   .hword 0x4 @ delta x
+   .hword 0x1c0 @ y
+   .hword 0xa @ type
    .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
+   .hword 0x0 @ z index 0
 @ Object 650
-   .hword 0x8 @ delta x
+   .hword 0x4 @ delta x
    .hword 0x180 @ y
    .hword 0x87 @ type
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0x140 @ z index 0 pal 5
 @ Object 651
-   .hword 0x0 @ delta x
-   .hword 0x1d0 @ y
+   .hword 0x8 @ delta x
+   .hword 0x180 @ y
    .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0xc0 @ z index 0 pal 3
 @ Object 652
    .hword 0x8 @ delta x
-   .hword 0x1d0 @ y
+   .hword 0x180 @ y
    .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0x140 @ z index 0 pal 5
 @ Object 653
    .hword 0x8 @ delta x
-   .hword 0x1d0 @ y
+   .hword 0x180 @ y
    .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0xc0 @ z index 0 pal 3
 @ Object 654
    .hword 0x8 @ delta x
+   .hword 0x180 @ y
+   .hword 0x87 @ type
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0x140 @ z index 0 pal 5
+@ Object 655
+   .hword 0x8 @ delta x
+   .hword 0x180 @ y
+   .hword 0x87 @ type
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 656
+   .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 655
-   .hword 0x4 @ delta x
-   .hword 0x130 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 656
-   .hword 0x0 @ delta x
-   .hword 0x140 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 657
-   .hword 0x4 @ delta x
+   .hword 0x8 @ delta x
+   .hword 0x180 @ y
+   .hword 0x87 @ type
+   .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
+   .hword 0x140 @ z index 0 pal 5
+@ Object 658
+   .hword 0x0 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 658
-   .hword 0x8 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x87 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
 @ Object 659
    .hword 0x8 @ delta x
    .hword 0x1d0 @ y
    .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
+   .hword 0xc0 @ z index 0 pal 3
 @ Object 660
-   .hword 0x3c @ delta x
+   .hword 0x8 @ delta x
    .hword 0x1d0 @ y
-   .hword 0x10 @ type
+   .hword 0x87 @ type
    .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
+   .hword 0x140 @ z index 0 pal 5
 @ Object 661
-   .hword 0x0 @ delta x
+   .hword 0x8 @ delta x
    .hword 0x1d0 @ y
-   .hword 0x76 @ type
-   .hword 0x10 @ bg layer 2 non rotated   
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
 @ Object 662
-   .hword 0x10 @ delta x
+   .hword 0x4 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 663
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 664
+   .hword 0x4 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 665
+   .hword 0x8 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 666
+   .hword 0x8 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x87 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 667
+   .hword 0x3c @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x10 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 668
+   .hword 0x0 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x76 @ type
+   .hword 0x10 @ bg layer 2 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 669
+   .hword 0x10 @ delta x
+   .hword 0x130 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 670
+   .hword 0x0 @ delta x
+   .hword 0x140 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 671
    .hword 0xd @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 665
+@ Object 672
    .hword 0x6 @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 666
+@ Object 673
    .hword 0x1d @ delta x
    .hword 0x180 @ y
    .hword 0x10 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 667
+@ Object 674
    .hword 0x0 @ delta x
    .hword 0x180 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 668
-   .hword 0x30 @ delta x
-   .hword 0x130 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 669
-   .hword 0x0 @ delta x
-   .hword 0x140 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 670
-   .hword 0x40 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0xa @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 671
-   .hword 0x20 @ delta x
-   .hword 0x130 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 672
-   .hword 0x0 @ delta x
-   .hword 0x140 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 673
-   .hword 0x10 @ delta x
-   .hword 0x17d @ y
-   .hword 0x15 @ type
-   .hword 0x18 @ bg layer 3 non rotated   
-   .hword 0x100 @ z index 0 pal 4
-@ Object 674
-   .hword 0x10 @ delta x
-   .hword 0x17d @ y
-   .hword 0x15 @ type
-   .hword 0x18 @ bg layer 3 non rotated   
-   .hword 0x100 @ z index 0 pal 4
 @ Object 675
-   .hword 0x40 @ delta x
+   .hword 0x30 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
@@ -4241,864 +4237,867 @@ jollyretrochristmas_spr_data:
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 677
-   .hword 0x0 @ delta x
+   .hword 0x40 @ delta x
    .hword 0x1c0 @ y
-   .hword 0xa4 @ type
+   .hword 0xa @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
 @ Object 678
-   .hword 0x0 @ delta x
-   .hword 0x1c0 @ y
-   .hword 0x76 @ type
-   .hword 0x10 @ bg layer 2 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 679
-   .hword 0xd @ delta x
-   .hword 0x170 @ y
-   .hword 0x9c @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x100 @ z index 0 pal 4
-@ Object 680
-   .hword 0x6 @ delta x
-   .hword 0x170 @ y
-   .hword 0x9c @ type
-   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
-   .hword 0x100 @ z index 0 pal 4
-@ Object 681
-   .hword 0x3d @ delta x
-   .hword 0x1d3 @ y
-   .hword 0x15 @ type
-   .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
-   .hword 0x100 @ z index 0 pal 4
-@ Object 682
-   .hword 0x10 @ delta x
+   .hword 0x20 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 679
+   .hword 0x0 @ delta x
+   .hword 0x140 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 680
+   .hword 0x10 @ delta x
+   .hword 0x17d @ y
+   .hword 0x15 @ type
+   .hword 0x18 @ bg layer 3 non rotated   
+   .hword 0x100 @ z index 0 pal 4
+@ Object 681
+   .hword 0x10 @ delta x
+   .hword 0x17d @ y
+   .hword 0x15 @ type
+   .hword 0x18 @ bg layer 3 non rotated   
+   .hword 0x100 @ z index 0 pal 4
+@ Object 682
+   .hword 0x40 @ delta x
+   .hword 0x130 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 683
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 684
+   .hword 0x0 @ delta x
+   .hword 0x1c0 @ y
+   .hword 0xa4 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 685
+   .hword 0x0 @ delta x
+   .hword 0x1c0 @ y
+   .hword 0x76 @ type
+   .hword 0x10 @ bg layer 2 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 686
+   .hword 0xd @ delta x
+   .hword 0x170 @ y
+   .hword 0x9c @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
+   .hword 0x100 @ z index 0 pal 4
+@ Object 687
+   .hword 0x6 @ delta x
+   .hword 0x170 @ y
+   .hword 0x9c @ type
+   .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
+   .hword 0x100 @ z index 0 pal 4
+@ Object 688
+   .hword 0x3d @ delta x
+   .hword 0x1d3 @ y
+   .hword 0x15 @ type
+   .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
+   .hword 0x100 @ z index 0 pal 4
+@ Object 689
+   .hword 0x10 @ delta x
+   .hword 0x130 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 690
+   .hword 0x0 @ delta x
+   .hword 0x140 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 691
    .hword 0x0 @ delta x
    .hword 0x1d3 @ y
    .hword 0x15 @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 685
+@ Object 692
    .hword 0x30 @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 686
+@ Object 693
    .hword 0x8 @ delta x
    .hword 0x1a0 @ y
    .hword 0x2d @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 687
+@ Object 694
    .hword 0x8 @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 688
+@ Object 695
    .hword 0x20 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 689
+@ Object 696
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 690
+@ Object 697
    .hword 0xd @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 691
+@ Object 698
    .hword 0x6 @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 692
+@ Object 699
    .hword 0x1d @ delta x
    .hword 0x1a8 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 693
+@ Object 700
    .hword 0x0 @ delta x
    .hword 0x1b0 @ y
    .hword 0x4d @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 694
+@ Object 701
    .hword 0x30 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 695
+@ Object 702
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 696
+@ Object 703
    .hword 0x60 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 697
+@ Object 704
    .hword 0x0 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 698
+@ Object 705
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 699
+@ Object 706
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 700
+@ Object 707
    .hword 0x0 @ delta x
    .hword 0x180 @ y
    .hword 0x4d @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x40 @ z index 0 pal 1
-@ Object 701
+@ Object 708
    .hword 0x0 @ delta x
    .hword 0x188 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 702
+@ Object 709
    .hword 0x5d @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 703
+@ Object 710
    .hword 0x3 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 704
+@ Object 711
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 705
+@ Object 712
    .hword 0x3 @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 706
+@ Object 713
    .hword 0x2d @ delta x
    .hword 0x1d0 @ y
    .hword 0xa @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 707
+@ Object 714
    .hword 0x2d @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 708
+@ Object 715
    .hword 0x3 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 709
+@ Object 716
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 710
+@ Object 717
    .hword 0x0 @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 711
+@ Object 718
    .hword 0x3 @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 712
+@ Object 719
    .hword 0xd @ delta x
    .hword 0x17d @ y
    .hword 0x15 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 713
+@ Object 720
    .hword 0x1d @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 714
+@ Object 721
    .hword 0x6 @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 715
+@ Object 722
    .hword 0xd @ delta x
    .hword 0x1c0 @ y
    .hword 0x10 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 716
+@ Object 723
    .hword 0x0 @ delta x
    .hword 0x1c0 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 717
+@ Object 724
    .hword 0x20 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 718
+@ Object 725
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 719
+@ Object 726
    .hword 0x20 @ delta x
    .hword 0x1d3 @ y
    .hword 0x15 @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 720
+@ Object 727
    .hword 0x10 @ delta x
    .hword 0x1d3 @ y
    .hword 0x15 @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 721
+@ Object 728
    .hword 0x30 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 722
+@ Object 729
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 723
+@ Object 730
    .hword 0x20 @ delta x
    .hword 0x180 @ y
    .hword 0xa @ type
    .hword 0x21 @ bg layer 4 non rotated  flipped vertically 
    .hword 0x0 @ z index 0
-@ Object 724
+@ Object 731
    .hword 0x1d @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 725
+@ Object 732
    .hword 0x6 @ delta x
    .hword 0x170 @ y
    .hword 0x9c @ type
    .hword 0x23 @ bg layer 4 non rotated flipped horizontally flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 726
+@ Object 733
    .hword 0x1a @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 727
+@ Object 734
    .hword 0x3 @ delta x
    .hword 0x130 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 728
+@ Object 735
    .hword 0x0 @ delta x
    .hword 0x140 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 729
+@ Object 736
    .hword 0x3 @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 730
+@ Object 737
    .hword 0x1d @ delta x
    .hword 0x1a0 @ y
    .hword 0x2 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 731
+@ Object 738
    .hword 0x0 @ delta x
    .hword 0x1a0 @ y
    .hword 0xf @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 732
+@ Object 739
    .hword 0x0 @ delta x
    .hword 0x1c0 @ y
    .hword 0x3 @ type
    .hword 0x6 @ changes OBJ for 0 frames
    .hword 0x7fff @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 733
+@ Object 740
    .hword 0x8 @ delta x
    .hword 0x1a0 @ y
    .hword 0x2e @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 734
+@ Object 741
    .hword 0x8 @ delta x
    .hword 0x1d3 @ y
    .hword 0x15 @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 735
+@ Object 742
    .hword 0x10 @ delta x
    .hword 0x1d3 @ y
    .hword 0x15 @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 736
+@ Object 743
    .hword 0x20 @ delta x
    .hword 0x110 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 737
-   .hword 0x0 @ delta x
-   .hword 0x120 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 738
-   .hword 0x60 @ delta x
-   .hword 0x110 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 739
-   .hword 0x0 @ delta x
-   .hword 0x120 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x2a1 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 740
-   .hword 0x0 @ delta x
-   .hword 0x180 @ y
-   .hword 0x3 @ type
-   .hword 0x4 @ changes BG for 0 frames
-   .hword 0x318c @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 741
-   .hword 0x2d @ delta x
-   .hword 0x1e0 @ y
-   .hword 0x9c @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
-   .hword 0x100 @ z index 0 pal 4
-@ Object 742
-   .hword 0x6 @ delta x
-   .hword 0x1e0 @ y
-   .hword 0x9c @ type
-   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
-   .hword 0x100 @ z index 0 pal 4
-@ Object 743
-   .hword 0x2d @ delta x
-   .hword 0x100 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 744
    .hword 0x0 @ delta x
-   .hword 0x110 @ y
+   .hword 0x120 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
 @ Object 745
+   .hword 0x60 @ delta x
+   .hword 0x110 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 746
+   .hword 0x0 @ delta x
+   .hword 0x120 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 747
+   .hword 0x0 @ delta x
+   .hword 0x180 @ y
+   .hword 0x3 @ type
+   .hword 0x4 @ changes BG for 0 frames
+   .hword 0x318c @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 748
+   .hword 0x2d @ delta x
+   .hword 0x1e0 @ y
+   .hword 0x9c @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x100 @ z index 0 pal 4
+@ Object 749
+   .hword 0x6 @ delta x
+   .hword 0x1e0 @ y
+   .hword 0x9c @ type
+   .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
+   .hword 0x100 @ z index 0 pal 4
+@ Object 750
+   .hword 0x2d @ delta x
+   .hword 0x100 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 751
+   .hword 0x0 @ delta x
+   .hword 0x110 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x2a1 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 752
    .hword 0x1 @ delta x
    .hword 0x106 @ y
    .hword 0x50 @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x180 @ z index 0 pal 6
    .hword 57344 @ rotation
-@ Object 746
+@ Object 753
    .hword 0xf @ delta x
    .hword 0x1d3 @ y
    .hword 0x15 @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 747
+@ Object 754
    .hword 0x10 @ delta x
    .hword 0x1d3 @ y
    .hword 0x15 @ type
    .hword 0x19 @ bg layer 3 non rotated  flipped vertically 
    .hword 0x100 @ z index 0 pal 4
-@ Object 748
+@ Object 755
    .hword 0x6 @ delta x
    .hword 0x10a @ y
    .hword 0x51 @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x180 @ z index 0 pal 6
    .hword 57344 @ rotation
-@ Object 749
+@ Object 756
    .hword 0xb @ delta x
    .hword 0xe8 @ y
    .hword 0x52 @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x180 @ z index 0 pal 6
    .hword 57344 @ rotation
-@ Object 750
+@ Object 757
    .hword 0x1c @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 751
+@ Object 758
    .hword 0x1 @ delta x
    .hword 0xfe @ y
    .hword 0x50 @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x180 @ z index 0 pal 6
    .hword 57344 @ rotation
-@ Object 752
+@ Object 759
    .hword 0x5 @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 753
+@ Object 760
    .hword 0xd @ delta x
    .hword 0xc0 @ y
    .hword 0xe @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x0 @ z index 0
    .hword 49152 @ rotation
-@ Object 754
+@ Object 761
    .hword 0x0 @ delta x
    .hword 0x100 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 755
+@ Object 762
    .hword 0x0 @ delta x
    .hword 0x110 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 756
+@ Object 763
    .hword 0x30 @ delta x
    .hword 0xe0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 757
+@ Object 764
    .hword 0x10 @ delta x
    .hword 0xa0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 758
+@ Object 765
    .hword 0x20 @ delta x
    .hword 0xe0 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x1f @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 759
+@ Object 766
    .hword 0x0 @ delta x
    .hword 0xf0 @ y
    .hword 0x3 @ type
    .hword 0x0 @ changes 1 for 0 frames
    .hword 0x2a1 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 760
+@ Object 767
    .hword 0x10 @ delta x
    .hword 0xc0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 761
+@ Object 768
    .hword 0x0 @ delta x
    .hword 0x110 @ y
    .hword 0x9 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 762
+@ Object 769
    .hword 0x0 @ delta x
    .hword 0x110 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 763
+@ Object 770
    .hword 0xd @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 764
+@ Object 771
    .hword 0x6 @ delta x
    .hword 0x1e0 @ y
    .hword 0x9c @ type
    .hword 0x22 @ bg layer 4 non rotated flipped horizontally  
    .hword 0x100 @ z index 0 pal 4
-@ Object 765
+@ Object 772
    .hword 0xd @ delta x
    .hword 0x140 @ y
    .hword 0xb @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 766
+@ Object 773
    .hword 0x10 @ delta x
    .hword 0xb0 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 767
+@ Object 774
    .hword 0x10 @ delta x
    .hword 0x140 @ y
    .hword 0xd @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 768
+@ Object 775
    .hword 0x10 @ delta x
    .hword 0x70 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 769
+@ Object 776
    .hword 0x10 @ delta x
    .hword 0xd0 @ y
    .hword 0xb1 @ type
    .hword 0x0 @ normal trigger
-@ Object 770
+@ Object 777
    .hword 0x0 @ delta x
    .hword 0x100 @ y
    .hword 0x9 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 771
+@ Object 778
    .hword 0x0 @ delta x
    .hword 0x100 @ y
    .hword 0x76 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 772
+@ Object 779
    .hword 0x10 @ delta x
    .hword 0xa0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 773
+@ Object 780
    .hword 0x18 @ delta x
    .hword 0x118 @ y
    .hword 0x17 @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 774
+@ Object 781
    .hword 0x38 @ delta x
    .hword 0x90 @ y
    .hword 0x3 @ type
    .hword 0x3 @ changes 4 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 775
+@ Object 782
    .hword 0x0 @ delta x
    .hword 0xa0 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 776
+@ Object 783
    .hword 0x0 @ delta x
    .hword 0xb0 @ y
    .hword 0x3 @ type
    .hword 0x4 @ changes BG for 0 frames
    .hword 0x7c13 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 777
+@ Object 784
    .hword 0x0 @ delta x
    .hword 0xf0 @ y
    .hword 0x1 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 778
+@ Object 785
    .hword 0x10 @ delta x
    .hword 0xe0 @ y
    .hword 0xb2 @ type
    .hword 0x0 @ normal trigger
-@ Object 779
+@ Object 786
    .hword 0x20 @ delta x
    .hword 0xb0 @ y
    .hword 0x3 @ type
    .hword 0x4 @ changes BG for 0 frames
    .hword 0x540d @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 780
+@ Object 787
    .hword 0x0 @ delta x
    .hword 0x100 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 781
+@ Object 788
    .hword 0x20 @ delta x
    .hword 0x118 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 782
+@ Object 789
    .hword 0x10 @ delta x
    .hword 0xe0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 783
+@ Object 790
    .hword 0x0 @ delta x
    .hword 0x118 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 784
+@ Object 791
    .hword 0x10 @ delta x
    .hword 0xb0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 785
+@ Object 792
    .hword 0x0 @ delta x
    .hword 0x118 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 786
+@ Object 793
    .hword 0x10 @ delta x
    .hword 0x118 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 787
+@ Object 794
    .hword 0x10 @ delta x
    .hword 0x118 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 788
+@ Object 795
    .hword 0x10 @ delta x
    .hword 0x110 @ y
    .hword 0xb @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 789
+@ Object 796
    .hword 0x0 @ delta x
    .hword 0x118 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 790
+@ Object 797
    .hword 0x20 @ delta x
    .hword 0x100 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 791
+@ Object 798
    .hword 0x10 @ delta x
    .hword 0xa0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 792
+@ Object 799
    .hword 0x20 @ delta x
    .hword 0x120 @ y
    .hword 0xd @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 793
+@ Object 800
    .hword 0x10 @ delta x
    .hword 0xd0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 794
+@ Object 801
    .hword 0x30 @ delta x
    .hword 0xb0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 795
+@ Object 802
    .hword 0x0 @ delta x
    .hword 0x138 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 796
+@ Object 803
    .hword 0x10 @ delta x
    .hword 0x138 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 797
+@ Object 804
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 798
+@ Object 805
    .hword 0x0 @ delta x
    .hword 0x100 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 799
+@ Object 806
    .hword 0x0 @ delta x
    .hword 0x138 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 800
+@ Object 807
    .hword 0x10 @ delta x
    .hword 0x138 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 801
+@ Object 808
    .hword 0x38 @ delta x
    .hword 0x30 @ y
    .hword 0xb @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 802
+@ Object 809
    .hword 0x18 @ delta x
    .hword 0xe0 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x39d @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 803
+@ Object 810
    .hword 0x8 @ delta x
    .hword 0x28 @ y
    .hword 0x7b @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 804
+@ Object 811
    .hword 0x30 @ delta x
    .hword 0x28 @ y
    .hword 0x7b @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 805
+@ Object 812
    .hword 0x48 @ delta x
    .hword 0xd0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 806
-   .hword 0x0 @ delta x
-   .hword 0x128 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5613 @ metatile ID appareance
-@ Object 807
-   .hword 0x10 @ delta x
-   .hword 0x128 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5645 @ metatile ID appareance
-@ Object 808
-   .hword 0x10 @ delta x
-   .hword 0x128 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5613 @ metatile ID appareance
-@ Object 809
-   .hword 0x8 @ delta x
-   .hword 0x110 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 3294 @ metatile ID appareance
-@ Object 810
-   .hword 0x8 @ delta x
-   .hword 0xb0 @ y
-   .hword 0x18 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x80 @ z index 0 pal 2
-@ Object 811
-   .hword 0x0 @ delta x
-   .hword 0xe0 @ y
-   .hword 0x3 @ type
-   .hword 0x3 @ changes 4 for 0 frames
-   .hword 0x39c @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 812
-   .hword 0x0 @ delta x
-   .hword 0x128 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5645 @ metatile ID appareance
 @ Object 813
-   .hword 0x10 @ delta x
+   .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
@@ -5107,983 +5106,1026 @@ jollyretrochristmas_spr_data:
    .hword 0x10 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 0x20 @ bg layer 4   z index 0 
    .hword 5645 @ metatile ID appareance
 @ Object 815
    .hword 0x10 @ delta x
-   .hword 0x90 @ y
-   .hword 0x17 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x80 @ z index 0 pal 2
-@ Object 816
-   .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 0x20 @ bg layer 4   z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 817
+@ Object 816
    .hword 0x8 @ delta x
    .hword 0x110 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
-   .hword 3374 @ metatile ID appareance
-@ Object 818
+   .hword 3294 @ metatile ID appareance
+@ Object 817
    .hword 0x8 @ delta x
+   .hword 0xb0 @ y
+   .hword 0x18 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x80 @ z index 0 pal 2
+@ Object 818
+   .hword 0x0 @ delta x
+   .hword 0xe0 @ y
+   .hword 0x3 @ type
+   .hword 0x3 @ changes 4 for 0 frames
+   .hword 0x39c @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 819
+   .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 819
-   .hword 0x10 @ delta x
-   .hword 0x128 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5613 @ metatile ID appareance
 @ Object 820
    .hword 0x10 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5645 @ metatile ID appareance
+   .hword 5613 @ metatile ID appareance
 @ Object 821
+   .hword 0x10 @ delta x
+   .hword 0x128 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5645 @ metatile ID appareance
+@ Object 822
+   .hword 0x10 @ delta x
+   .hword 0x90 @ y
+   .hword 0x17 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x80 @ z index 0 pal 2
+@ Object 823
+   .hword 0x0 @ delta x
+   .hword 0x128 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5613 @ metatile ID appareance
+@ Object 824
+   .hword 0x8 @ delta x
+   .hword 0x110 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 3374 @ metatile ID appareance
+@ Object 825
+   .hword 0x8 @ delta x
+   .hword 0x128 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5645 @ metatile ID appareance
+@ Object 826
+   .hword 0x10 @ delta x
+   .hword 0x128 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5613 @ metatile ID appareance
+@ Object 827
+   .hword 0x10 @ delta x
+   .hword 0x128 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5645 @ metatile ID appareance
+@ Object 828
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 822
+@ Object 829
    .hword 0x0 @ delta x
    .hword 0xd0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 823
+@ Object 830
    .hword 0x10 @ delta x
    .hword 0x100 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 824
+@ Object 831
    .hword 0x28 @ delta x
    .hword 0xb0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 825
+@ Object 832
    .hword 0x38 @ delta x
    .hword 0x90 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 826
+@ Object 833
    .hword 0x20 @ delta x
    .hword 0xe0 @ y
    .hword 0x3 @ type
    .hword 0x3 @ changes 4 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 827
+@ Object 834
    .hword 0x10 @ delta x
    .hword 0xe0 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 828
+@ Object 835
    .hword 0x30 @ delta x
    .hword 0x90 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 829
+@ Object 836
    .hword 0x10 @ delta x
    .hword 0xc0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 830
+@ Object 837
    .hword 0x0 @ delta x
    .hword 0x110 @ y
    .hword 0xb @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 831
+@ Object 838
    .hword 0x10 @ delta x
    .hword 0xf0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 832
+@ Object 839
    .hword 0x40 @ delta x
    .hword 0xb0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 833
+@ Object 840
    .hword 0x0 @ delta x
    .hword 0xf0 @ y
    .hword 0x3 @ type
    .hword 0x3 @ changes 4 for 0 frames
    .hword 0x39c @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 834
+@ Object 841
    .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 835
+@ Object 842
    .hword 0x10 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 836
+@ Object 843
    .hword 0x10 @ delta x
    .hword 0xd0 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 837
+@ Object 844
    .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 838
+@ Object 845
    .hword 0x10 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 839
+@ Object 846
    .hword 0x10 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 840
+@ Object 847
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 841
+@ Object 848
    .hword 0x10 @ delta x
    .hword 0xf0 @ y
    .hword 0x52 @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x40 @ z index 0 pal 1
    .hword 60802 @ rotation
-@ Object 842
+@ Object 849
    .hword 0x10 @ delta x
    .hword 0xc0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 843
+@ Object 850
    .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 844
+@ Object 851
    .hword 0x1 @ delta x
    .hword 0xf7 @ y
    .hword 0x51 @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x40 @ z index 0 pal 1
    .hword 60802 @ rotation
-@ Object 845
+@ Object 852
    .hword 0x3f @ delta x
    .hword 0xc0 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x39c @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 846
+@ Object 853
    .hword 0x0 @ delta x
    .hword 0xf0 @ y
    .hword 0xb @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 847
+@ Object 854
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 848
+@ Object 855
    .hword 0x28 @ delta x
    .hword 0xe8 @ y
    .hword 0x62 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 849
+@ Object 856
    .hword 0x8 @ delta x
    .hword 0xc0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 850
+@ Object 857
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 851
+@ Object 858
    .hword 0x18 @ delta x
    .hword 0xe8 @ y
    .hword 0x62 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 852
+@ Object 859
    .hword 0x18 @ delta x
    .hword 0xf0 @ y
    .hword 0xb @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 853
+@ Object 860
    .hword 0x10 @ delta x
    .hword 0xa0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 854
+@ Object 861
    .hword 0x20 @ delta x
    .hword 0xd0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 855
+@ Object 862
    .hword 0x0 @ delta x
    .hword 0x120 @ y
    .hword 0x6c @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 856
+@ Object 863
    .hword 0x8 @ delta x
    .hword 0x148 @ y
    .hword 0x7a @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x0 @ z index 0
-@ Object 857
+@ Object 864
    .hword 0x0 @ delta x
    .hword 0x178 @ y
    .hword 0x7a @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x0 @ z index 0
-@ Object 858
+@ Object 865
    .hword 0x8 @ delta x
    .hword 0x120 @ y
    .hword 0x6c @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 859
+@ Object 866
    .hword 0x30 @ delta x
    .hword 0xa0 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 860
+@ Object 867
    .hword 0x10 @ delta x
    .hword 0xd8 @ y
    .hword 0xd @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 861
+@ Object 868
    .hword 0x20 @ delta x
    .hword 0xd0 @ y
    .hword 0x3 @ type
    .hword 0x3 @ changes 4 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 862
+@ Object 869
    .hword 0x10 @ delta x
    .hword 0xb8 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 863
+@ Object 870
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 864
+@ Object 871
    .hword 0x10 @ delta x
    .hword 0x168 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 865
+@ Object 872
    .hword 0x20 @ delta x
    .hword 0xd0 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 866
+@ Object 873
    .hword 0x0 @ delta x
    .hword 0x130 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 867
+@ Object 874
    .hword 0x18 @ delta x
    .hword 0x90 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 868
+@ Object 875
    .hword 0x8 @ delta x
    .hword 0xc0 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 869
+@ Object 876
    .hword 0x0 @ delta x
    .hword 0xf0 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 870
+@ Object 877
    .hword 0x10 @ delta x
    .hword 0x120 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 871
+@ Object 878
    .hword 0x0 @ delta x
    .hword 0x160 @ y
    .hword 0x15 @ type
    .hword 0x10 @ bg layer 2 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 872
+@ Object 879
    .hword 0x30 @ delta x
    .hword 0xa0 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 873
+@ Object 880
    .hword 0x30 @ delta x
    .hword 0xa0 @ y
    .hword 0x3d @ type
    .hword 0x24 @ bg layer 4 rotated   
    .hword 0x140 @ z index 0 pal 5
    .hword 4733 @ rotation
-@ Object 874
+@ Object 881
    .hword 0x0 @ delta x
    .hword 0xd0 @ y
    .hword 0xb2 @ type
    .hword 0x0 @ normal trigger
-@ Object 875
+@ Object 882
    .hword 0x0 @ delta x
    .hword 0xf0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 876
+@ Object 883
    .hword 0x18 @ delta x
    .hword 0x118 @ y
    .hword 0x17 @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x100 @ z index 0 pal 4
-@ Object 877
+@ Object 884
    .hword 0x18 @ delta x
    .hword 0x90 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 878
+@ Object 885
    .hword 0x20 @ delta x
    .hword 0xb0 @ y
    .hword 0x3 @ type
    .hword 0x3 @ changes 4 for 0 frames
    .hword 0x3ff @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 879
+@ Object 886
    .hword 0x30 @ delta x
    .hword 0xd0 @ y
    .hword 0x3d @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 880
+@ Object 887
    .hword 0x0 @ delta x
    .hword 0x120 @ y
    .hword 0x3d @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 881
+@ Object 888
    .hword 0x40 @ delta x
    .hword 0xd0 @ y
    .hword 0x3d @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 882
+@ Object 889
    .hword 0x0 @ delta x
    .hword 0x120 @ y
    .hword 0x3d @ type
    .hword 0x8 @ bg layer 1 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 883
+@ Object 890
    .hword 0x50 @ delta x
    .hword 0xe0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 884
+@ Object 891
    .hword 0x10 @ delta x
    .hword 0xc0 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 885
+@ Object 892
    .hword 0x0 @ delta x
    .hword 0x110 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 886
+@ Object 893
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 887
+@ Object 894
    .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 888
+@ Object 895
    .hword 0x10 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 889
+@ Object 896
    .hword 0x10 @ delta x
    .hword 0xf0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 890
+@ Object 897
    .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 891
+@ Object 898
    .hword 0x10 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 892
+@ Object 899
    .hword 0x10 @ delta x
    .hword 0xb0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 893
+@ Object 900
    .hword 0x0 @ delta x
    .hword 0x128 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 894
+@ Object 901
    .hword 0x20 @ delta x
    .hword 0xd0 @ y
    .hword 0x3d @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 895
+@ Object 902
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x6b @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 896
+@ Object 903
    .hword 0x0 @ delta x
    .hword 0x120 @ y
    .hword 0x6b @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 897
+@ Object 904
    .hword 0x0 @ delta x
    .hword 0x150 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 898
+@ Object 905
    .hword 0x20 @ delta x
    .hword 0xd0 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5757 @ metatile ID appareance
-@ Object 899
-   .hword 0x0 @ delta x
-   .hword 0x170 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5757 @ metatile ID appareance
-@ Object 900
-   .hword 0x10 @ delta x
-   .hword 0x90 @ y
-   .hword 0x28 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 901
-   .hword 0x0 @ delta x
-   .hword 0xb0 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5757 @ metatile ID appareance
-@ Object 902
-   .hword 0x0 @ delta x
-   .hword 0xc0 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5757 @ metatile ID appareance
-@ Object 903
-   .hword 0x0 @ delta x
-   .hword 0xd0 @ y
-   .hword 0x14 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x140 @ z index 0 pal 5
-@ Object 904
-   .hword 0x0 @ delta x
-   .hword 0xe0 @ y
-   .hword 0x2b @ type
-   .hword 0x20 @ bg layer 4   z index 0 
-   .hword 5757 @ metatile ID appareance
-@ Object 905
-   .hword 0x0 @ delta x
-   .hword 0xf0 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5757 @ metatile ID appareance
 @ Object 906
    .hword 0x0 @ delta x
-   .hword 0x100 @ y
+   .hword 0x170 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5757 @ metatile ID appareance
 @ Object 907
-   .hword 0x0 @ delta x
-   .hword 0x120 @ y
+   .hword 0x10 @ delta x
+   .hword 0x90 @ y
    .hword 0x28 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
 @ Object 908
    .hword 0x0 @ delta x
-   .hword 0x140 @ y
+   .hword 0xb0 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5757 @ metatile ID appareance
 @ Object 909
    .hword 0x0 @ delta x
-   .hword 0x150 @ y
+   .hword 0xc0 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5757 @ metatile ID appareance
 @ Object 910
    .hword 0x0 @ delta x
-   .hword 0x170 @ y
+   .hword 0xd0 @ y
    .hword 0x14 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
 @ Object 911
-   .hword 0x10 @ delta x
-   .hword 0xd0 @ y
+   .hword 0x0 @ delta x
+   .hword 0xe0 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5757 @ metatile ID appareance
 @ Object 912
    .hword 0x0 @ delta x
-   .hword 0x170 @ y
+   .hword 0xf0 @ y
    .hword 0x2b @ type
    .hword 0x20 @ bg layer 4   z index 0 
    .hword 5757 @ metatile ID appareance
 @ Object 913
+   .hword 0x0 @ delta x
+   .hword 0x100 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5757 @ metatile ID appareance
+@ Object 914
+   .hword 0x0 @ delta x
+   .hword 0x120 @ y
+   .hword 0x28 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 915
+   .hword 0x0 @ delta x
+   .hword 0x140 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5757 @ metatile ID appareance
+@ Object 916
+   .hword 0x0 @ delta x
+   .hword 0x150 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5757 @ metatile ID appareance
+@ Object 917
+   .hword 0x0 @ delta x
+   .hword 0x170 @ y
+   .hword 0x14 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x140 @ z index 0 pal 5
+@ Object 918
+   .hword 0x10 @ delta x
+   .hword 0xd0 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5757 @ metatile ID appareance
+@ Object 919
+   .hword 0x0 @ delta x
+   .hword 0x170 @ y
+   .hword 0x2b @ type
+   .hword 0x20 @ bg layer 4   z index 0 
+   .hword 5757 @ metatile ID appareance
+@ Object 920
    .hword 0x20 @ delta x
    .hword 0x120 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 914
+@ Object 921
    .hword 0x20 @ delta x
    .hword 0xd0 @ y
    .hword 0x3 @ type
    .hword 0x1 @ changes 2 for 0 frames
    .hword 0x3bd @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 915
+@ Object 922
    .hword 0x0 @ delta x
    .hword 0xf8 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 916
+@ Object 923
    .hword 0x10 @ delta x
    .hword 0xf8 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 917
+@ Object 924
    .hword 0x10 @ delta x
    .hword 0xa0 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 918
-   .hword 0x0 @ delta x
-   .hword 0xf8 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5645 @ metatile ID appareance
-@ Object 919
-   .hword 0x10 @ delta x
-   .hword 0xf8 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5613 @ metatile ID appareance
-@ Object 920
-   .hword 0x10 @ delta x
-   .hword 0xf8 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5645 @ metatile ID appareance
-@ Object 921
-   .hword 0x0 @ delta x
-   .hword 0x148 @ y
-   .hword 0x59 @ type
-   .hword 0xa0 @ coin 1 bg layer 4 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 922
-   .hword 0x10 @ delta x
-   .hword 0xf8 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5613 @ metatile ID appareance
-@ Object 923
-   .hword 0x10 @ delta x
-   .hword 0x90 @ y
-   .hword 0x17 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0xc0 @ z index 0 pal 3
-@ Object 924
-   .hword 0x0 @ delta x
-   .hword 0xf8 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5645 @ metatile ID appareance
 @ Object 925
-   .hword 0x10 @ delta x
+   .hword 0x0 @ delta x
    .hword 0xf8 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5613 @ metatile ID appareance
+   .hword 5645 @ metatile ID appareance
 @ Object 926
    .hword 0x10 @ delta x
-   .hword 0xc0 @ y
-   .hword 0x18 @ type
-   .hword 0x20 @ bg layer 4 non rotated   
-   .hword 0x80 @ z index 0 pal 2
+   .hword 0xf8 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5613 @ metatile ID appareance
 @ Object 927
-   .hword 0x0 @ delta x
+   .hword 0x10 @ delta x
    .hword 0xf8 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
 @ Object 928
+   .hword 0x0 @ delta x
+   .hword 0x148 @ y
+   .hword 0x59 @ type
+   .hword 0xa0 @ coin 1 bg layer 4 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 929
+   .hword 0x10 @ delta x
+   .hword 0xf8 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5613 @ metatile ID appareance
+@ Object 930
+   .hword 0x10 @ delta x
+   .hword 0x90 @ y
+   .hword 0x17 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0xc0 @ z index 0 pal 3
+@ Object 931
+   .hword 0x0 @ delta x
+   .hword 0xf8 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5645 @ metatile ID appareance
+@ Object 932
+   .hword 0x10 @ delta x
+   .hword 0xf8 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5613 @ metatile ID appareance
+@ Object 933
+   .hword 0x10 @ delta x
+   .hword 0xc0 @ y
+   .hword 0x18 @ type
+   .hword 0x20 @ bg layer 4 non rotated   
+   .hword 0x80 @ z index 0 pal 2
+@ Object 934
+   .hword 0x0 @ delta x
+   .hword 0xf8 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5645 @ metatile ID appareance
+@ Object 935
    .hword 0x30 @ delta x
    .hword 0x90 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 929
+@ Object 936
    .hword 0x10 @ delta x
    .hword 0xc0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 930
+@ Object 937
    .hword 0x8 @ delta x
    .hword 0x108 @ y
    .hword 0xd @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 931
+@ Object 938
    .hword 0x28 @ delta x
    .hword 0xf0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 932
+@ Object 939
    .hword 0x10 @ delta x
    .hword 0x90 @ y
    .hword 0x18 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 933
+@ Object 940
    .hword 0x20 @ delta x
    .hword 0xb0 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 934
+@ Object 941
    .hword 0x0 @ delta x
    .hword 0x110 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x140 @ z index 0 pal 5
-@ Object 935
-   .hword 0x0 @ delta x
-   .hword 0x200 @ y
-   .hword 0x3 @ type
-   .hword 0x2 @ changes 3 for 0 frames
-   .hword 0x0 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 936
+@ Object 942
    .hword 0x10 @ delta x
    .hword 0x120 @ y
    .hword 0x85 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 937
-   .hword 0x0 @ delta x
-   .hword 0x1d0 @ y
-   .hword 0x3 @ type
-   .hword 0xf4 @ changes BG for 30 frames
-   .hword 0x0 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 938
-   .hword 0x0 @ delta x
-   .hword 0x1e0 @ y
-   .hword 0x3 @ type
-   .hword 0x0 @ changes 1 for 0 frames
-   .hword 0x1f @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 939
-   .hword 0x0 @ delta x
-   .hword 0x1f0 @ y
-   .hword 0x3 @ type
-   .hword 0x3 @ changes 4 for 0 frames
-   .hword 0x2c0 @ color
-   .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 940
+@ Object 943
    .hword 0x10 @ delta x
    .hword 0xc0 @ y
    .hword 0x19 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x80 @ z index 0 pal 2
-@ Object 941
+@ Object 944
    .hword 0x0 @ delta x
    .hword 0x120 @ y
    .hword 0x85 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 942
+@ Object 945
    .hword 0x10 @ delta x
    .hword 0xf0 @ y
    .hword 0x3d @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 943
+@ Object 946
    .hword 0x0 @ delta x
    .hword 0x120 @ y
    .hword 0x85 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x40 @ z index 0 pal 1
-@ Object 944
+@ Object 947
    .hword 0x10 @ delta x
    .hword 0x30 @ y
    .hword 0x3 @ type
    .hword 0xf5 @ changes GROUND for 30 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 945
+@ Object 948
    .hword 0x0 @ delta x
    .hword 0x50 @ y
    .hword 0x3 @ type
    .hword 0x6 @ changes OBJ for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 946
+@ Object 949
    .hword 0x20 @ delta x
    .hword 0x108 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
-@ Object 947
+@ Object 950
    .hword 0x8 @ delta x
    .hword 0xf0 @ y
    .hword 0x35 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 948
+@ Object 951
    .hword 0x8 @ delta x
    .hword 0x108 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5613 @ metatile ID appareance
-@ Object 949
-   .hword 0x10 @ delta x
-   .hword 0x108 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5645 @ metatile ID appareance
-@ Object 950
-   .hword 0x10 @ delta x
-   .hword 0x108 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5613 @ metatile ID appareance
-@ Object 951
-   .hword 0x10 @ delta x
-   .hword 0x108 @ y
-   .hword 0x2b @ type
-   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5645 @ metatile ID appareance
 @ Object 952
    .hword 0x10 @ delta x
    .hword 0x108 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
-   .hword 5613 @ metatile ID appareance
+   .hword 5645 @ metatile ID appareance
 @ Object 953
-   .hword 0x8 @ delta x
-   .hword 0xf0 @ y
-   .hword 0x2 @ type
-   .hword 0x0 @ bg layer 0 non rotated   
-   .hword 0x0 @ z index 0
+   .hword 0x10 @ delta x
+   .hword 0x108 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5613 @ metatile ID appareance
 @ Object 954
-   .hword 0x8 @ delta x
+   .hword 0x10 @ delta x
    .hword 0x108 @ y
    .hword 0x2b @ type
    .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
    .hword 5645 @ metatile ID appareance
 @ Object 955
    .hword 0x10 @ delta x
+   .hword 0x108 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5613 @ metatile ID appareance
+@ Object 956
+   .hword 0x8 @ delta x
+   .hword 0xf0 @ y
+   .hword 0x2 @ type
+   .hword 0x0 @ bg layer 0 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 957
+   .hword 0x8 @ delta x
+   .hword 0x108 @ y
+   .hword 0x2b @ type
+   .hword 0x22 @ bg layer 4 flipped horizontally  z index 0 
+   .hword 5645 @ metatile ID appareance
+@ Object 958
+   .hword 0x10 @ delta x
    .hword 0x10 @ y
    .hword 0x3 @ type
    .hword 0x2 @ changes 3 for 0 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 956
+@ Object 959
    .hword 0x0 @ delta x
    .hword 0x60 @ y
    .hword 0x3 @ type
    .hword 0xf7 @ changes LINE for 30 frames
    .hword 0x0 @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 957
+@ Object 960
    .hword 0x0 @ delta x
    .hword 0xf0 @ y
    .hword 0x3 @ type
    .hword 0xf2 @ changes 3 for 30 frames
    .hword 0x7fff @ color
    .hword 0x0 @ doesn't copy any channel normal trigger
-@ Object 958
-   .hword 0x50 @ delta x
+@ Object 961
+   .hword 0x0 @ delta x
+   .hword 0x200 @ y
+   .hword 0x3 @ type
+   .hword 0x2 @ changes 3 for 0 frames
+   .hword 0x0 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 962
+   .hword 0x10 @ delta x
+   .hword 0x1d0 @ y
+   .hword 0x3 @ type
+   .hword 0xf4 @ changes BG for 30 frames
+   .hword 0x0 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 963
+   .hword 0x0 @ delta x
+   .hword 0x1e0 @ y
+   .hword 0x3 @ type
+   .hword 0x0 @ changes 1 for 0 frames
+   .hword 0x1f @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 964
+   .hword 0x0 @ delta x
+   .hword 0x1f0 @ y
+   .hword 0x3 @ type
+   .hword 0x3 @ changes 4 for 0 frames
+   .hword 0x2c0 @ color
+   .hword 0x0 @ doesn't copy any channel normal trigger
+@ Object 965
+   .hword 0xe0 @ delta x
    .hword 0x1c8 @ y
    .hword 0x34 @ type
    .hword 0x18 @ bg layer 3 non rotated   
    .hword 0x0 @ z index 0
-@ Object 959
+@ Object 966
+   .hword 0x0 @ delta x
+   .hword 0x218 @ y
+   .hword 0x34 @ type
+   .hword 0x18 @ bg layer 3 non rotated   
+   .hword 0x0 @ z index 0
+@ Object 967
    .hword 0x10 @ delta x
    .hword 0x1c0 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x200 @ z index 0 pal 8
-@ Object 960
-   .hword 0x0 @ delta x
-   .hword 0x218 @ y
-   .hword 0x34 @ type
-   .hword 0x18 @ bg layer 3 non rotated   
-   .hword 0x0 @ z index 0
-@ Object 961
+@ Object 968
    .hword 0x18 @ delta x
    .hword 0x1c0 @ y
    .hword 0x14 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x1c0 @ z index 0 pal 7
-@ Object 962
+@ Object 969
    .hword 0x18 @ delta x
    .hword 0x1c0 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x200 @ z index 0 pal 8
-@ Object 963
+@ Object 970
    .hword 0x0 @ delta x
    .hword 0x218 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 964
+@ Object 971
    .hword 0x18 @ delta x
    .hword 0x1c0 @ y
    .hword 0x59 @ type
    .hword 0x120 @ coin 2 bg layer 4 non rotated   
    .hword 0x0 @ z index 0
-@ Object 965
+@ Object 972
    .hword 0x18 @ delta x
    .hword 0x1c0 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x200 @ z index 0 pal 8
-@ Object 966
+@ Object 973
    .hword 0x0 @ delta x
    .hword 0x218 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 967
+@ Object 974
    .hword 0x18 @ delta x
    .hword 0x1c0 @ y
    .hword 0x14 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x1c0 @ z index 0 pal 7
-@ Object 968
+@ Object 975
    .hword 0x18 @ delta x
    .hword 0x1c0 @ y
    .hword 0x16 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x200 @ z index 0 pal 8
-@ Object 969
+@ Object 976
    .hword 0x0 @ delta x
    .hword 0x218 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 970
+@ Object 977
    .hword 0x30 @ delta x
    .hword 0x218 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 971
+@ Object 978
    .hword 0x30 @ delta x
    .hword 0x218 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 972
+@ Object 979
    .hword 0x30 @ delta x
    .hword 0x218 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0xc0 @ z index 0 pal 3
-@ Object 973
+@ Object 980
    .hword 0x30 @ delta x
    .hword 0x218 @ y
    .hword 0x17 @ type
    .hword 0x20 @ bg layer 4 non rotated   
    .hword 0x180 @ z index 0 pal 6
-@ Object 974
-   .hword 0xe0 @ delta x
+@ Object 981
+   .hword 0x40 @ delta x
    .hword 0x190 @ y
    .hword 0x3 @ type
    .hword 0xf2 @ changes 3 for 30 frames
