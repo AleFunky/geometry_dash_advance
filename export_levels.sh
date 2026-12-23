@@ -34,6 +34,7 @@ levels=(
   dorabaebasic5
   dorabaebasic6
   dorabaebasic7
+  dorabaebasic10
   goldenclub
   squareadv
   selectpaymenttype
@@ -51,6 +52,7 @@ levels=(
   revolution
   tig_oglevel
   fireaura_tig
+  tetrix
   thenightmare
   demonjumper
   rose
