@@ -5,7 +5,7 @@
 | Song | Author | Covered by |
 |---|---|---|
 |Main Menu|RobTop|ElAngel378 & orionConstel|
-|Practice|OcularNebula-Stay Inside Me|orionConstel & okujassu|
+|Stay Inside Me (Practice)|OcularNebula|orionConstel & okujassu|
 |Stereo Madness|Forever Bound|orionConstel & ElAngel378|
 |Back On Track|DJVI|Sotos_24 & okujassu|
 |Polargeist|Step|orionConstel|
@@ -21,9 +21,9 @@
 |Electroman Adventures|Waterflame|orionConstel|
 |Clubstep|DJ-Nate|orionConstel|
 |Electrodynamix|DJ-Nate|orionConstel|
-|Hexagon Force|Waterflame|ElAngel378|
+|Hexagon Force|Waterflame|Sotos_24|
 |Blast Processing|Waterflame|milkywaydotmoe|
-|Theory of Everything 2|DJ-Nate|Sotos_24 & ziqiangao|
+|Theory of Everything 2|DJ-Nate|Sotos_24|
 |The Challenge|RobTop|Xamix|
 
 ## Custom Music
@@ -35,7 +35,7 @@
 |Rose|Cornandbeans|Orionconstel|
 |Every End|Dimrain47|Orionconstel|
 |Problematic|Rukkus|HatSwitch|
-|Ultimate Destruction|TMM43|Orionconstel|
+|Ultimate Destruction|TMM43|Xamix|
 |Clown Party Remix (Dorabaebasic 7) |Waterflame|Orionconstel|
 |Death Moon|SoundHolicK|HatSwitch|
 |Select Payment Type|Crafty Jumper|Crafty Jumper|
@@ -43,5 +43,6 @@
 |Final Battle (Acropolis)|WaterFlame|HatSwitch|
 |Fire Aura|Kid2Will|Sotos_24|
 |Stereo Madness 2|Forever Bound|okujassu|
-|Infernoplex|Dimrain47|Orionconstel|
-|Snow!|Waterflame|Sotos_24
+|Infernoplex|Dimrain47|Xamix|
+|Snow!|Waterflame|Sotos_24|
+|Tetris Remix [Final] (Tetrix)|Parkerman1700|Sotos_24
