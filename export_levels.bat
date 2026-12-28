@@ -64,6 +64,7 @@ py export_levels.py^
  cantlettroll^
  acropolis^
  kaleidoscopic^
+ bloodbath^
  everyend^
  test^
  test2^
