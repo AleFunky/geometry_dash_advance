@@ -15,7 +15,7 @@ const unsigned int darkness_properties[] = {
  /*song*/          MOD_BASEAB,
  /*name length*/   8,
  /*difficulty*/    0,
- /*stars*/         0,
+ /*stars*/         2,
  /*coins number*/  0,
  /*background*/    0,
  /*ground*/        0,
