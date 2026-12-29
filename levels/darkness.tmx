@@ -18,7 +18,7 @@
   <property name="OBJ" type="color" value="#ffffffff" />
   <property name="Song" value="BASEAB" />
   <property name="Speed" type="int" value="1" />
-  <property name="Stars" type="int" value="0" />
+  <property name="Stars" type="int" value="2" />
  </properties>
  <tileset firstgid="1" source="famidash.tsx" />
  <tileset firstgid="16385" source="sprites.tsx" />
