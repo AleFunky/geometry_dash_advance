@@ -25,6 +25,7 @@ py export_levels.py^
  sonar^
  retray^
  invisontrack^
+ darkness^
  xmaschallenge^
  leveleasy^
  endofline^
@@ -45,6 +46,8 @@ py export_levels.py^
  dynamicontrack^
  iceland^
  ultimatedestruction^
+ chippe^
+ chillout^
  pyrophoric^
  cantletgov2^
  f^
