@@ -45,6 +45,7 @@ py export_levels.py^
  dynamicontrack^
  iceland^
  ultimatedestruction^
+ chillout^
  pyrophoric^
  cantletgov2^
  f^
