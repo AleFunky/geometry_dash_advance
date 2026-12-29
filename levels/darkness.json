@@ -85235,7 +85235,7 @@
     {
       "name": "Stars",
       "type": "int",
-      "value": 0
+      "value": 2
     }
   ],
   "renderorder": "right-down",
